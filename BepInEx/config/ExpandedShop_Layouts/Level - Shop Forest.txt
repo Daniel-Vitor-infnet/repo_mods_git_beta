@@ -1,6 +1,6 @@
 # ExpandedShop SAVE ALL Preset v2.8
 BIOME|Level - Shop Forest
-NO_MORESHOP_SHELVES|1
+NO_MORESHOP_SHELVES|0
 SEED|1472049897
 MODULE|Module - Shop - DE - Diner
 MODULE|Module - Shop - N - Middle Stands
@@ -9,10 +9,10 @@ MODULE|Start Room - Shop Forest - 2
 GRIDTILE|9|0|0|2|Module - Shop - DE - Diner|270
 GRIDTILE|10|0|1|0|Module - Shop - N - Middle Stands|270
 GRIDTILE|10|1|0|4|Module - Shop - S - Cosmetic Machine 01|0
-SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/RIGHT|Connected
 SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/BOT|Not Connected
-SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/LEFT|Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/RIGHT|Connected
 SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/TOP|Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/LEFT|Connected
 HIDE|Shop prop coffee machine (1)|-18.927|1.861|7.170
 HIDE|Shop prop coffee machine (2)|-19.793|1.861|7.170
 HIDE|Shop prop hotdog machine|-17.696|1.463|7.196
