@@ -1,0 +1,15 @@
+# ExpandedShop SAVE ALL Preset v2.7
+BIOME|Level - Shop Dead Forest
+NO_MORESHOP_SHELVES|1
+SEED|552494888
+MODULE|Module - Shop - DE - Diner
+MODULE|Module - Shop - N - Center Extract
+MODULE|Module - Shop - S - Cosmetic Machine 01
+MODULE|Start Room - Shop Dead Forest - 2
+GRIDTILE|9|0|0|2|Module - Shop - DE - Diner|270
+GRIDTILE|10|0|1|0|Module - Shop - N - Center Extract|90
+GRIDTILE|10|1|0|4|Module - Shop - S - Cosmetic Machine 01|0
+SWITCH|Level Generator/Level/Module - Shop - N - Center Extract/WALLS/BOT|Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Center Extract/WALLS/TOP|Not Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Center Extract/WALLS/LEFT|Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Center Extract/WALLS/RIGHT|Connected
