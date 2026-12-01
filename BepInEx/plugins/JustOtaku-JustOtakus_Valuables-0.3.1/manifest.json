@@ -1,0 +1,9 @@
+{
+  "name": "JustOtakus_Valuables",
+  "description": "Adds a lot of custom new valuables and items to the game.",
+  "version_number": "0.3.1",
+  "dependencies": [
+    "Zehs-REPOLib-4.3.0"
+  ],
+  "website_url": "https://www.twitch.tv/just_otaku"
+}
