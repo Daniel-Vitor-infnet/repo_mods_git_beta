@@ -1,0 +1,56 @@
+# =====================================================================
+# Controle de Logs e Boot Rapido (ON = Diagnostico | OFF = Modo Rapido)
+# Formatos aceitos:
+#   arquivo.cfg; [Secao]; Chave
+#   arquivo.cfg; [Secao]; Chave; ValorON; ValorOFF
+# =====================================================================
+
+# --- Fixos de performance (sempre aplicados em ON e OFF) ---
+BepInEx.cfg; [Caching]; EnableAssemblyCache; true; true
+BepInEx.cfg; [Logging.Disk]; WriteUnityLog; true; true
+com.mentalize.repoperformance.cfg; [TextureStreaming]; Enable; false; false
+com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; false
+
+
+# --- Nucleo BepInEx e SmartLog ---
+BepInEx.cfg; [Logging.Console]; Enabled; true; false
+BepInEx.cfg; [Logging.Disk]; LogLevels; All; Fatal, Error, Warning, Message, Info
+BepInEx.cfg; [Harmony.Logger]; LogChannels; All; Warn, Error
+NoobSupremo.SmartLog.cfg; [Geral]; IncluirMensagensDebug; true; false
+
+# --- Seus mods ---
+com.noobsupremo.expandedshop.cfg; [4. Diagnostico]; DebugLogs; true; false
+com.noobsupremo.modsfixeds.cfg; [0. Geral]; Logs Extras; true; false
+com.noobsupremo.repoperfsuite.cfg; [Diagnostico]; AtivarPerfDiagLog; true; false
+
+# --- Mods que estavam com Debug/Log pesado LIGADO ---
+HatterMeleeWeaponsPack.cfg; [Katana]; DebugLog; true; false
+HatterMeleeWeaponsPack.cfg; [Nunchuck]; DebugLog; true; false
+HatterMeleeWeaponsPack.cfg; [Scythe]; DebugLog; true; false
+HatterWeaponsPack.cfg; [Orb Cannon]; DebugLog; true; false
+interestinglevels.repo.cfg; [1. General]; Debug logging; true; false
+interestinglevels.repo.cfg; [8. Advanced]; Tuning log; true; false
+TargetDummy.cfg; [Model]; LogRobeParts; true; false
+TargetDummy.cfg; [Model]; DebugLog; true; false
+
+# --- Mods com Debug/Verbose disponivel para investigacao ---
+com.nlp-core-team.repooptimizer.cfg; [General]; VerboseLogging; true; false
+com.osmar.ReversibleBatteryDrone.cfg; [General]; DebugLogging; true; false
+DarkSpider90.ChargingStationTuning.cfg; [General]; Debug Logs; true; false
+DarkSpider90.ExtraBattleUpgrades.cfg; [Diagnostics]; Debug Log; true; false
+DarkSpider90.MoreStandsForShops.cfg; [General]; Debug Logs; true; false
+Eugene8388608.Unremove.cfg; [General]; LogAddedPrefabRefs; true; false
+Jettcodey.JettsShopConfig.cfg; [Dev General]; DebugLogging; true; false
+Jettcodey.MoreShopItems.cfg; [Dev General]; Item Spawn Logs; true; false
+Mhz.REPOMoreHead.cfg; [Logging]; EnableVerboseLogging; true; false
+networksync.repo.cfg; [4. Debug]; Verbose Logging; true; false
+OverlayHUD.cfg; [Diagnostics]; Logging; true; false
+Rehaan.ExtraShopItems.cfg; [1. Shop]; Item Log; true; false
+Rehaan.ExtraShopItems.cfg; [1. Shop]; Performance Log; true; false
+repo.livingdouble.cfg; [Diagnostics]; Verbose; true; false
+REPOLib.cfg; [General]; ExtendedLogging; true; false
+ricketywrecked.repo.latejoinplus.cfg; [Debug]; DebugLogging; true; false
+
+# --- Niveis de log por texto ---
+HeroHanex.NoItemSpawnLimit.cfg; [General]; LogLevel; Debug; Info
+Vippy.SharedUpgradesPlus.cfg; [General]; LogLevel; Debug; Off
