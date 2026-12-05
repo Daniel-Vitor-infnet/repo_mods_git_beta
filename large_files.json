@@ -8,8 +8,20 @@
                       "sha256":  "e16bcf15e16e13f527491cdf7845b2fe6521a738d8f7c9c721866a8496e1fc8e"
                   },
                   {
-                      "path":  "BepInEx/plugin/The_Scratching_Post.repobundle",
-                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugin__The_Scratching_Post.repobundle",
+                      "path":  "BepInEx/plugins/Eberk-Cats-2.13.8/Cats.repobundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Eberk-Cats-2.13.8__Cats.repobundle",
+                      "size":  127014398,
+                      "sha256":  "a40b03ad5e3a9404d142c77586a862fbc130857dede8dd7bafba9848855b4d97"
+                  },
+                  {
+                      "path":  "BepInEx/plugins/Rogue-Backrooms-1.1.9/Backrooms.repobundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Rogue-Backrooms-1.1.9__Backrooms.repobundle",
+                      "size":  156607826,
+                      "sha256":  "2d30abd51002a26f6e98dc38d983d373ce7b3afc875482bf0335df018ad328eb"
+                  },
+                  {
+                      "path":  "BepInEx/plugins/The_Scratching_Post.repobundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__The_Scratching_Post.repobundle",
                       "size":  286831733,
                       "sha256":  "3caa9ef23ac2189773781a8052f71747537d10857ca7ea2bd0fee22972e46ecb"
                   }
