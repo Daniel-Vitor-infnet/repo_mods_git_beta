@@ -1,0 +1,17 @@
+{
+    "tag":  "large-assets",
+    "files":  [
+                  {
+                      "path":  "BepInEx/grafico/Qualidade/Vippy/nvngx_dlssnr.dll",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__grafico__Qualidade__Vippy__nvngx_dlssnr.dll",
+                      "size":  165840496,
+                      "sha256":  "e16bcf15e16e13f527491cdf7845b2fe6521a738d8f7c9c721866a8496e1fc8e"
+                  },
+                  {
+                      "path":  "BepInEx/plugin/The_Scratching_Post.repobundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugin__The_Scratching_Post.repobundle",
+                      "size":  286831733,
+                      "sha256":  "3caa9ef23ac2189773781a8052f71747537d10857ca7ea2bd0fee22972e46ecb"
+                  }
+              ]
+}
