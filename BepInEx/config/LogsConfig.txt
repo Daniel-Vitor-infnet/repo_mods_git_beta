@@ -12,16 +12,16 @@ com.mentalize.repoperformance.cfg; [TextureStreaming]; Enable; false; false
 com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; false
 
 
-# --- Nucleo BepInEx e SmartLog ---
+# --- Nucleo BepInEx e SmartLog (sem Debug/IL para nao estourar o log) ---
 BepInEx.cfg; [Logging.Console]; Enabled; true; false
-BepInEx.cfg; [Logging.Disk]; LogLevels; All; Fatal, Error, Warning, Message, Info
-BepInEx.cfg; [Harmony.Logger]; LogChannels; All; Warn, Error
-NoobSupremo.SmartLog.cfg; [Geral]; IncluirMensagensDebug; true; false
+BepInEx.cfg; [Logging.Disk]; LogLevels; Fatal, Error, Warning, Message, Info; Fatal, Error, Warning, Info
+BepInEx.cfg; [Harmony.Logger]; LogChannels; Warn, Error; Warn, Error
+NoobSupremo.SmartLog.cfg; [Geral]; IncluirMensagensDebug; false; false
 
 # --- Seus mods ---
-com.noobsupremo.expandedshop.cfg; [4. Diagnostico]; DebugLogs; true; false
-com.noobsupremo.modsfixeds.cfg; [0. Geral]; Logs Extras; true; false
-com.noobsupremo.repoperfsuite.cfg; [Diagnostico]; AtivarPerfDiagLog; true; false
+..\NoobSupremo\Admin\MapsEdits\NoobMapEdit.cfg; [4. Diagnostico]; DebugLogs; true; false
+com.noobsupremo.noobfix.cfg; [0. Geral]; Logs Extras; true; false
+com.noobsupremo.noobperforme.cfg; [Diagnostico]; AtivarPerfDiagLog; true; false
 
 # --- Mods que estavam com Debug/Log pesado LIGADO ---
 HatterMeleeWeaponsPack.cfg; [Katana]; DebugLog; true; false
@@ -52,5 +52,5 @@ REPOLib.cfg; [General]; ExtendedLogging; true; false
 ricketywrecked.repo.latejoinplus.cfg; [Debug]; DebugLogging; true; false
 
 # --- Niveis de log por texto ---
-HeroHanex.NoItemSpawnLimit.cfg; [General]; LogLevel; Debug; Info
-Vippy.SharedUpgradesPlus.cfg; [General]; LogLevel; Debug; Off
+HeroHanex.NoItemSpawnLimit.cfg; [General]; LogLevel; Info; Off
+Vippy.SharedUpgradesPlus.cfg; [General]; LogLevel; Info; Off
