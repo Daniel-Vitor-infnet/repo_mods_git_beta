@@ -7,16 +7,19 @@
 
 # --- Fixos de performance (sempre aplicados em ON e OFF) ---
 BepInEx.cfg; [Caching]; EnableAssemblyCache; true; true
-BepInEx.cfg; [Logging.Disk]; WriteUnityLog; true; true
+BepInEx.cfg; [Logging]; LogConsoleToUnityLog; false; false
+BepInEx.cfg; [Logging.Disk]; InstantFlushing; false; false
 com.mentalize.repoperformance.cfg; [TextureStreaming]; Enable; false; false
 com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; false
 
-
-# --- Nucleo BepInEx e SmartLog (sem Debug/IL para nao estourar o log) ---
-BepInEx.cfg; [Logging.Console]; Enabled; true; false
-BepInEx.cfg; [Logging.Disk]; LogLevels; Fatal, Error, Warning, Message, Info; Fatal, Error, Warning, Info
+# --- Nucleo BepInEx e SmartLog (ON = completo sem IL | OFF = minimo e oculto) ---
 BepInEx.cfg; [Harmony.Logger]; LogChannels; Warn, Error; Warn, Error
-NoobSupremo.SmartLog.cfg; [Geral]; IncluirMensagensDebug; false; false
+BepInEx.cfg; [Logging.Console]; Enabled; true; false
+BepInEx.cfg; [Logging.Console]; LogLevels; Fatal, Error, Warning, Message, Info; Fatal, Error
+BepInEx.cfg; [Logging.Disk]; Enabled; true; true
+BepInEx.cfg; [Logging.Disk]; WriteUnityLog; true; false
+BepInEx.cfg; [Logging.Disk]; LogLevels; Fatal, Error, Warning, Message, Info, Debug; Fatal, Error, Message
+NoobSupremo.SmartLog.cfg; [Geral]; IncluirMensagensDebug; true; false
 
 # --- Seus mods ---
 ..\NoobSupremo\Admin\MapsEdits\NoobMapEdit.cfg; [4. Diagnostico]; DebugLogs; true; false
