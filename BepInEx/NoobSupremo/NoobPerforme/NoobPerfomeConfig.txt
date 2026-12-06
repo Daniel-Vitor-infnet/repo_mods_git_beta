@@ -1,0 +1,28 @@
+# =====================================================================
+# Controle de Presets Graficos (DESEMPENHO vs BATATA)
+# Formatos aceitos:
+#   arquivo.cfg; [Secao]; Chave
+#   arquivo.cfg; [Secao]; Chave; ValorDesempenho; ValorBatata
+# =====================================================================
+
+# --- Fixos sem conflito com NoobPerforme ---
+com.nlp-core-team.repooptimizer.cfg; [General]; Enabled; true; true
+com.nlp-core-team.repooptimizer.cfg; [General]; ReapplyQualitySettings; false; false
+com.nlp-core-team.repooptimizer.cfg; [Lighting]; EnableLightOptimization; false; false
+com.nlp-core-team.repooptimizer.cfg; [Particles]; EnableParticleOptimization; false; false
+com.nlp-core-team.repooptimizer.cfg; [Post-Processing]; EnablePostProcessingCleanup; true; true
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableRenderScale; true; true
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableTextureMipLimit; false; false
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableLodControl; false; false
+com.mentalize.repoperformance.cfg; [TextureStreaming]; Enable; false; false
+com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; false
+com.mentalize.repoperformance.cfg; [Logging]; DisableUnityStackTraces; true; true
+com.mentalize.repoperformance.cfg; [Logging]; SuppressPluginLogSpam; true; true
+com.mentalize.repoperformance.cfg; [Logging]; DedupeRepeatedLogs; true; true
+
+# --- Variaveis entre DESEMPENHO e BATATA ---
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; RenderScale; 0.75; 0.5
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableCameraHdr; false; true
+com.mentalize.repoperformance.cfg; [Culling]; Enable; true; true
+com.mentalize.repoperformance.cfg; [Culling]; Multiplier; 0.75; 0.45
+```[cite: 1, 2, 5]
