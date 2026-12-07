@@ -1,0 +1,13 @@
+- **1.0.4**
+    - Spawns about as often as a vanilla enemy now. The default Rarity was 80, which the game's pick (everyone in the tier rolls up to their rarity, highest roll wins) turned into almost never; it's 100 now, and a saved 80 is raised to 100 once.
+    - Players that monsters can't notice (SCPItems' SCP-268 cap, or any mod that uses the game's own "no vision" list) are left alone: she doesn't chase, hit or catch them in the dark.
+    - Fixed the dark purple patches on her hair and bun.
+- **1.0.3**
+    - Removed the model-preview key (F4) that shipped in 1.0.2.
+- **1.0.2**
+    - She hunts at a walking pace now (2.0 m/s, was 1.4): you have to sprint to get away from her.
+    - The in-game portrait on the README.
+- **1.0.1**
+    - README: a hint of what she does.
+- **1.0.0**
+    - First release.

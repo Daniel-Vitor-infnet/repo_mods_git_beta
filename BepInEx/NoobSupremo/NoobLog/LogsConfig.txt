@@ -12,19 +12,20 @@ BepInEx.cfg; [Logging.Disk]; InstantFlushing; false; false
 com.mentalize.repoperformance.cfg; [TextureStreaming]; Enable; false; false
 com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; false
 
-# --- Nucleo BepInEx e SmartLog (ON = completo sem IL | OFF = minimo e oculto) ---
+# --- Nucleo BepInEx e NoobLog (ON = completo sem IL | OFF = minimo e oculto) ---
 BepInEx.cfg; [Harmony.Logger]; LogChannels; Warn, Error; Warn, Error
 BepInEx.cfg; [Logging.Console]; Enabled; true; false
 BepInEx.cfg; [Logging.Console]; LogLevels; Fatal, Error, Warning, Message, Info; Fatal, Error
 BepInEx.cfg; [Logging.Disk]; Enabled; true; true
 BepInEx.cfg; [Logging.Disk]; WriteUnityLog; true; false
 BepInEx.cfg; [Logging.Disk]; LogLevels; Fatal, Error, Warning, Message, Info, Debug; Fatal, Error, Message
-NoobSupremo.SmartLog.cfg; [Geral]; IncluirMensagensDebug; true; false
+..\NoobSupremo\NoobLog\NoobLog.cfg; [Geral]; IncluirMensagensDebug; true; false
 
-# --- Seus mods ---
+# --- Seus mods (centralizados em BepInEx\NoobSupremo) ---
 ..\NoobSupremo\Admin\MapsEdits\NoobMapEdit.cfg; [4. Diagnostico]; DebugLogs; true; false
-com.noobsupremo.noobfix.cfg; [0. Geral]; Logs Extras; true; false
-com.noobsupremo.noobperforme.cfg; [Diagnostico]; AtivarPerfDiagLog; true; false
+..\NoobSupremo\MapsEdits\NoobMapEdit.cfg; [4. Diagnostico]; DebugLogs; true; false
+..\NoobSupremo\NoobFix\NoobFix.cfg; [0. Geral]; Logs Extras; true; false
+..\NoobSupremo\NoobPerforme\NoobPerforme.cfg; [Diagnostico]; AtivarPerfDiagLog; true; false
 
 # --- Mods que estavam com Debug/Log pesado LIGADO ---
 HatterMeleeWeaponsPack.cfg; [Katana]; DebugLog; true; false

@@ -25,4 +25,3 @@ com.nlp-core-team.repooptimizer.cfg; [Rendering]; RenderScale; 0.75; 0.5
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableCameraHdr; false; true
 com.mentalize.repoperformance.cfg; [Culling]; Enable; true; true
 com.mentalize.repoperformance.cfg; [Culling]; Multiplier; 0.75; 0.45
-```[cite: 1, 2, 5]

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "baseCleanPlugins": [
+    "REPOConfig",
+    "MenuLib"
+  ],
+  "managedNoobFiles": [
+    "BepInEx/NoobSupremo/pack_manifest.json",
+    "BepInEx/NoobSupremo/NoobLog/LogsConfig.txt",
+    "BepInEx/NoobSupremo/NoobPerforme/NoobPerformeConfig.txt"
+  ],
+  "graphicProfiles": {
+    "Desempenho": {
+      "folders": ["Desempenho"],
+      "preset": "Desempenho"
+    },
+    "Batata": {
+      "folders": ["Desempenho", "Batata"],
+      "preset": "Batata"
+    },
+    "Qualidade": {
+      "folders": ["Qualidade"],
+      "preset": ""
+    }
+  }
+}
