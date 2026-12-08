@@ -9,60 +9,7 @@ MODULE|Start Room - Shop Forest - 1
 GRIDTILE|9|0|0|4|Module - Shop - S - Cosmetic Machine 01|270
 GRIDTILE|10|0|1|0|Module - Shop - N - Center Extract|180
 GRIDTILE|10|1|0|2|Module - Shop - DE - Car Service|0
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/RIGHT#0|Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/TOP#0|Connected
 SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/LEFT#0|Not Connected
-MOVE|Extraction Point|0.000|0.000|7.500|0.000|0.000|8.150|0.00|90.00|0.00|1.103|1.103|1.103|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/EXTRACTION#0/Extraction Point#0
-HIDE|Shop garage car|-3.127|2.317|24.998|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Shop garage car#0|-1.182|2.302|24.998
-HIDE|shop car lift|-0.834|0.000|25.000|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop car lift#0|-0.366|0.639|24.994
-HIDE|Arctic Stairs Catwalk (1)|-2.250|-4.000|26.250|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Arctic Stairs Catwalk (1)#0|-4.140|-2.014|25.000
-HIDE|Arctic Stairs Catwalk|-0.250|-4.000|23.750|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Arctic Stairs Catwalk#0|1.640|-2.014|25.000
-HIDE|Museum Storage Pallet Square (1)|-6.766|0.219|20.822|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Pallet Square (1)#0|-6.767|0.320|20.815
-HIDE|Museum Storage Pallet Square|-6.766|0.000|20.822|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Pallet Square#0|-6.766|0.101|20.814
-HIDE|Museum Storage Shelf Short (2)|-3.510|0.000|20.440|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Shelf Short (2)#0|-3.508|0.443|20.446
-HIDE|Museum Storage Shelf Short (3)|-3.510|0.884|20.440|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Shelf Short (3)#0|-3.508|1.327|20.446
-HIDE|Museum Storage Shelf Short (4)|-3.510|1.776|20.440|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Shelf Short (4)#0|-3.508|2.219|20.446
-HIDE|Shop Magazine Stand|-4.991|-0.005|14.479|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/Shop Magazine Stand#0|-4.991|1.034|14.434
-HIDE|Shop Magazine Holder - Empty|-3.210|0.000|14.248|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0/Connected#0/Shop Magazine Holder - Empty#0|-3.210|1.316|14.303
-HIDE|Shop Magazine Holder - Empty (1)|-6.798|-0.005|14.450|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0/Connected#0/Shop Magazine Holder - Empty (1)#0|-6.743|1.311|14.451
-HIDE|valuable shelf (1)|5.477|0.000|11.666|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf (1)#0|5.089|0.578|11.292
-HIDE|valuable shelf|5.435|0.000|3.327|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf#0|5.061|0.578|3.715
-HIDE|Plant 01|-6.948|0.000|10.854|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0/Connected#0/Plant 01#0|-6.903|1.571|10.837
-HIDE|Soda Machine|-1.617|0.000|18.567|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Soda Machine#0|-1.620|1.556|17.819
-HIDE|Wall Corner Outer (2)|-0.750|4.000|17.500|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Wall Corner Outer (2)#0|-0.700|2.000|17.450
-HIDE|Shop Wall 01 - 1x0.25 - Main|-0.750|0.000|18.750|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/---- Level ------------#0/WALLS#0/INSIDE#0/Shop Wall 01 - 1x0.25 - Main#0|-0.700|2.000|18.125
-HIDE|Wall Corner Outer (3)|-0.750|4.000|17.500|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Wall Corner Outer (3)#0|-0.800|2.000|17.450
-HIDE|Trashcan|-0.258|0.000|18.192|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Trashcan#0|-0.258|0.384|18.192
-HIDE|Wall - 1x0.25 - Flat|-0.750|0.000|17.500|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/---- Level ------------#0/WALLS#0/INSIDE#0/Shop Wall 01 - 1x0.25 - Main (1)#0/Wall - 1x0.25 - Flat#0|-0.800|2.000|18.125
-HIDE|valuable shelf short (1)|3.556|0.012|13.741|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf short (1)#0|3.335|0.788|13.526
-HIDE|Candy Shelf|-3.705|-0.020|4.532|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/PROPS#0/Candy Shelf#0|-3.716|0.622|4.532
-HIDE|Trashcan Trash (1)|-3.720|1.141|5.007|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/PROPS#0/Trashcan Trash (1)#0|-3.721|1.139|5.007
-HIDE|Trashcan Trash|-3.732|1.118|4.056|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/PROPS#0/Trashcan Trash#0|-3.732|1.116|4.056
-HIDE|Museum Storage Shelf Short|-3.508|0.000|29.276|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Shelf Short#0|-3.506|0.443|29.286
-HIDE|shop product C red (3)|-4.650|0.895|28.944|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop product C red (3)#0|-4.650|1.152|28.944
-HIDE|shop product fuel can|-4.262|1.788|29.326|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop product fuel can#0|-4.253|2.149|29.325
-HIDE|Museum Storage Shelf Short (1)|-3.508|0.893|29.276|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Museum Storage Shelf Short (1)#0|-3.506|1.336|29.286
-HIDE|shop product car fluid|-2.647|0.895|29.216|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop product car fluid#0|-2.669|1.243|29.214
-HIDE|Barrel (3)|-6.475|0.000|29.441|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Barrel (3)#0|-6.227|0.563|29.454
-HIDE|Barrel (2)|-6.977|0.000|29.205|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Barrel (2)#0|-6.977|0.563|29.454
-HIDE|shop product C red (4)|-2.196|0.895|29.554|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop product C red (4)#0|-2.196|1.152|29.554
-HIDE|shop wall shelf|-6.934|1.187|27.289|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop wall shelf#0|-7.186|1.986|27.289
-HIDE|shop product C red (1)|-7.061|1.212|26.774|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop product C red (1)#0|-7.061|1.432|26.774
-HIDE|shop product C red (2)|-7.144|1.212|27.815|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop product C red (2)#0|-7.144|1.432|27.815
-PROP|SCENE:Floor 0.5x0.5 Shop Tiles (2)|1.398|0.050|23.640|0.00|359.00|0.00|1.103|1.103|1.103|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/OUTSIDE FLOOR#0/Floor 0.5x0.5 Shop Tiles (2)#0
-PROP|SCENE:Floor 0.5x0.5 Shop Tiles (2)|-1.006|0.050|23.638|0.00|359.00|0.00|1.103|1.103|1.103|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/OUTSIDE FLOOR#0/Floor 0.5x0.5 Shop Tiles (2)#0
-PROP|SCENE:Floor 0.5x0.5 Shop Tiles (2)|-3.580|0.050|23.541|0.00|359.00|0.00|1.103|1.103|1.103|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/OUTSIDE FLOOR#0/Floor 0.5x0.5 Shop Tiles (2)#0
-PROP|custom_soda_shelf|6.476|0.000|25.165|0.00|359.00|0.00|1.050|0.949|0.694
-PROP|SCENE:Floor 0.5x0.5 Shop Tiles (2)|-6.312|0.067|23.666|0.00|359.00|0.00|1.103|1.103|1.103|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/OUTSIDE FLOOR#0/Floor 0.5x0.5 Shop Tiles (2)#0
-PROP|valuable_shelf_custom|-5.123|-0.100|14.830|0.00|180.00|0.00|1.103|0.882|1.103
-PROP|SCENE:valuable shelf (1)|0.987|0.050|25.317|0.00|180.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf (1)#0
-PROP|SCENE:valuable shelf (1)|0.943|0.050|25.263|0.00|0.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf (1)#0
-PROP|custom_soda_shelf|6.075|0.000|7.580|0.00|0.00|0.00|1.000|0.904|0.661
-PROP|SCENE:valuable shelf short (1)|-7.182|0.000|11.669|0.00|90.00|0.00|0.986|0.986|0.688|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf short (1)#0
-PROP|SCENE:valuable shelf|4.046|0.111|13.312|0.00|225.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf#0
-PROP|SCENE:valuable shelf|-2.385|0.000|16.937|0.00|90.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf#0
-FUNC|EXTRACTION|Extraction Point|-5.648|0.000|21.810|0.00|0.00|0.00|1.103|1.103|1.103
-FUNC|MIRROR|Shop Mirror|0.263|2.300|-14.072|0.00|0.00|0.00|1.702|1.170|1.631
-FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|-1.721|4.060|20.611|0.00|0.00|0.00|0.500|0.500|0.500
-FUNC|EXTRACTION|Extraction Point|-4.831|0.000|28.418|0.00|180.00|0.00|1.103|1.103|1.103
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/RIGHT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/TOP#0|Connected

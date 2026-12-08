@@ -1,0 +1,3 @@
+SCENE:Arctic Small Table
+SCENE:valuable shelf
+SCENE:valuable shelf (1)

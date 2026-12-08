@@ -6,13 +6,13 @@ MODULE|Module - Shop - DE - Car Service
 MODULE|Module - Shop - N - Center Extract
 MODULE|Module - Shop - S - Cosmetic Machine 01
 MODULE|Start Room - Shop Forest - 1
-GRIDTILE|9|0|0|4|Module - Shop - S - Cosmetic Machine 01|270
+GRIDTILE|9|0|0|2|Module - Shop - S - Cosmetic Machine 01|270
 GRIDTILE|10|0|1|0|Module - Shop - N - Center Extract|180
-GRIDTILE|10|1|0|2|Module - Shop - DE - Car Service|0
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/RIGHT#0|Connected
+GRIDTILE|10|1|0|4|Module - Shop - DE - Car Service|0
 SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/LEFT#0|Not Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
 SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/TOP#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/RIGHT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
 MOVE|Extraction Point|0.000|0.000|7.500|0.000|0.000|8.150|0.00|90.00|0.00|1.103|1.103|1.103|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/EXTRACTION#0/Extraction Point#0
 HIDE|Shop garage car|-3.127|2.317|24.998|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Shop garage car#0|-1.182|2.302|24.998
 HIDE|shop car lift|-0.834|0.000|25.000|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/shop car lift#0|-0.366|0.639|24.994
@@ -62,7 +62,9 @@ PROP|custom_soda_shelf|6.075|0.000|7.580|0.00|0.00|0.00|1.000|0.904|0.661
 PROP|SCENE:valuable shelf short (1)|-7.182|0.000|11.669|0.00|90.00|0.00|0.986|0.986|0.688|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf short (1)#0
 PROP|SCENE:valuable shelf|4.046|0.111|13.312|0.00|225.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf#0
 PROP|SCENE:valuable shelf|-2.385|0.000|16.937|0.00|90.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf#0
+PROP|SCENE:Gas Container|4.641|0.016|20.515|0.00|270.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - DE - Car Service#0/Gas Container#0
 FUNC|EXTRACTION|Extraction Point|-5.648|0.000|21.810|0.00|0.00|0.00|1.103|1.103|1.103
 FUNC|MIRROR|Shop Mirror|0.263|2.300|-14.072|0.00|0.00|0.00|1.702|1.170|1.631
 FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|-1.721|4.060|20.611|0.00|0.00|0.00|0.500|0.500|0.500
 FUNC|EXTRACTION|Extraction Point|-4.831|0.000|28.418|0.00|180.00|0.00|1.103|1.103|1.103
+FUNC|EXTRACTION|Extraction Point|-2.782|0.070|8.160|0.00|270.00|0.00|1.103|1.103|1.103
