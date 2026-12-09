@@ -20,6 +20,12 @@
                       "sha256":  "2d30abd51002a26f6e98dc38d983d373ce7b3afc875482bf0335df018ad328eb"
                   },
                   {
+                      "path":  "BepInEx/plugins/ThatDRW-MVP_SubwayStation_Shop-1.0.1/mvp_subwaystationshopmod_bundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__ThatDRW-MVP_SubwayStation_Shop-1.0.1__mvp_subwaystationshopmod_bundle",
+                      "size":  282586326,
+                      "sha256":  "abc67180101e99e023a51d70c67fb290b78e595fd51971c5ce9bd12d68651566"
+                  },
+                  {
                       "path":  "BepInEx/plugins/The_Scratching_Post.repobundle",
                       "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__The_Scratching_Post.repobundle",
                       "size":  273960355,
