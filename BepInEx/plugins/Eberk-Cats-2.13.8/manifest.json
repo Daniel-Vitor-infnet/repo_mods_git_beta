@@ -1,7 +1,7 @@
 {
   "name": "Cats",
   "description": "Lots of cats for you to sel.. adopt!",
-  "version_number": "2.13.8",
+  "version_number": "2.13.10",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.1"
