@@ -1,3 +1,3 @@
-SCENE:Arctic Small Table
-SCENE:valuable shelf
-SCENE:valuable shelf (1)
+SCENE:Breakable Wall Whole|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Breakable Wall Wall#0/Breakable Wall#0/Breakable Wall Whole#0
+SCENE:valuable shelf|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf#0
+SCENE:valuable shelf (1)|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/ITEM STANDS#0/valuable shelf (1)#0

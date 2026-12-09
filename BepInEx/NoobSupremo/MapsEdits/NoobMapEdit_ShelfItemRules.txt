@@ -1,0 +1,6 @@
+﻿# NoobMapEdit - Regras globais de itens proibidos por tipo de prateleira
+# Formato: BAN|TipoPrateleira|ItemKey
+BAN|custom_soda_shelf|Item Gun Friendship Cannon
+BAN|custom_soda_shelf|Item Gun Orb Cannon
+BAN|custom_soda_shelf|Item Gun Rocket Launcher
+BAN|valuable_shelf_custom|Item Gun Rocket Launcher
