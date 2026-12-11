@@ -1,0 +1,10 @@
+{
+  "name": "Ping_It",
+  "description": "This is a mod that allows you to ping valuables, enemies, items, and more for you and your friends",
+  "version_number": "1.4.2",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ],
+  "website_url": "https://ko-fi.com/eberk30"
+}
