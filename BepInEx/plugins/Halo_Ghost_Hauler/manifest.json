@@ -1,8 +1,8 @@
 {
   "name": "Halo_Ghost_Hauler",
-  "version_number": "0.2.0",
+  "version_number": "0.3.1",
   "website_url": "",
-  "description": "Adds Halo's Ghost as a separate shop vehicle with a pink neon console and curved twin hatches. Haul $40,000 in valuables for $10,000 more than the standard Hauler. Own both in one save.",
+  "description": "Drive a Ghost with twin guns that steer and track enemies. Hold E or Xbox X for alternating neon blue plasma fire. Carries $40,000. Free truck spawn with both Elephant mods.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.1"
