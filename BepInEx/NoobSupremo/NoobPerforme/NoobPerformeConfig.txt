@@ -5,23 +5,35 @@
 #   arquivo.cfg; [Secao]; Chave; ValorDesempenho; ValorBatata
 # =====================================================================
 
-# --- Fixos sem conflito com NoobPerforme ---
+# --- Fixos sem conflito entre os 3 mods ---
 com.nlp-core-team.repooptimizer.cfg; [General]; Enabled; true; true
+com.nlp-core-team.repooptimizer.cfg; [General]; ToggleHotkey; None; None
 com.nlp-core-team.repooptimizer.cfg; [General]; ReapplyQualitySettings; false; false
 com.nlp-core-team.repooptimizer.cfg; [Lighting]; EnableLightOptimization; false; false
 com.nlp-core-team.repooptimizer.cfg; [Particles]; EnableParticleOptimization; false; false
 com.nlp-core-team.repooptimizer.cfg; [Post-Processing]; EnablePostProcessingCleanup; true; true
+com.nlp-core-team.repooptimizer.cfg; [Post-Processing]; PatchVolumeOnEnable; true; true
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableRenderScale; true; true
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableTextureMipLimit; false; false
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableLodControl; false; false
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableSoftParticles; true; true
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableLodCrossFade; true; true
+
+com.mentalize.repoperformance.cfg; [AdaptivePhysics]; EnableAdaptivePhysics; false; false
+com.mentalize.repoperformance.cfg; [FrameRate]; MaximumDeltaTime; 0.1; 0.1
 com.mentalize.repoperformance.cfg; [TextureStreaming]; Enable; false; false
-com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; false
 com.mentalize.repoperformance.cfg; [Logging]; DisableUnityStackTraces; true; true
 com.mentalize.repoperformance.cfg; [Logging]; SuppressPluginLogSpam; true; true
-com.mentalize.repoperformance.cfg; [Logging]; DedupeRepeatedLogs; true; true
+com.mentalize.repoperformance.cfg; [Logging]; DedupeRepeatedLogs; false; false
 
-# --- Variaveis entre DESEMPENHO e BATATA ---
-com.nlp-core-team.repooptimizer.cfg; [Rendering]; RenderScale; 0.75; 0.5
+# --- Variaveis entre DESEMPENHO (bonito e leve) e BATATA (Celeron) ---
+com.nlp-core-team.repooptimizer.cfg; [Post-Processing]; DisabledPostEffects; MotionBlur,ScreenSpaceAmbientOcclusion,DepthOfField,ChromaticAberration,FilmGrain,AmbientOcclusion,Grain; Bloom,MotionBlur,ScreenSpaceAmbientOcclusion,DepthOfField,ChromaticAberration,FilmGrain,Vignette,AmbientOcclusion,Grain
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; RenderScale; 0.85; 0.5
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableMsaa; false; true
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableAnisotropicFiltering; false; true
+com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableShadowCascades; false; true
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableCameraHdr; false; true
+
 com.mentalize.repoperformance.cfg; [Culling]; Enable; true; true
 com.mentalize.repoperformance.cfg; [Culling]; Multiplier; 0.75; 0.45
+com.mentalize.repoperformance.cfg; [GC]; CollectGCOnSceneLoad; false; true
