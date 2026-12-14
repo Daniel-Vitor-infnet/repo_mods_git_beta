@@ -1,0 +1,9 @@
+{
+  "name": "REPOOptimizer",
+  "version_number": "1.2.1",
+  "website_url": "",
+  "description": "Performance optimizer for R.E.P.O. on low-end hardware: time-sliced scans, texture streaming, safe asset unloading, distance animator culling. Configurable via BepInEx config or REPOConfig.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
