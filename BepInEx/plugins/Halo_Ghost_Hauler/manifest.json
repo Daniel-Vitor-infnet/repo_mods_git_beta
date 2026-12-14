@@ -1,8 +1,8 @@
 {
   "name": "Halo_Ghost_Hauler",
-  "version_number": "0.3.1",
+  "version_number": "0.5.0",
   "website_url": "",
-  "description": "Drive a Ghost with twin guns that steer and track enemies. Hold E or Xbox X for alternating neon blue plasma fire. Carries $40,000. Free truck spawn with both Elephant mods.",
+  "description": "Buy the Ghost Hauler separately in the shop for $10,000 more than the Hauler. Carries $40,000. Twin plasma guns share 40 shots and recharge at the truck station.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.1"

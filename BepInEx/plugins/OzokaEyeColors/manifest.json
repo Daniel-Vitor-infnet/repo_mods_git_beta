@@ -1,0 +1,9 @@
+{
+  "name": "OzokaEyeColors",
+  "version_number": "1.3.1",
+  "website_url": "https://ozoka-gaming.at",
+  "description": "Customize your eye color, pupil size, rainbow effect and flashlight color. Settings sync with other players who have the mod.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}

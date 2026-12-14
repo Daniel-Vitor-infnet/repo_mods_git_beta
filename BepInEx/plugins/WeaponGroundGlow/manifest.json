@@ -1,0 +1,9 @@
+{
+  "name": "WeaponGroundGlow",
+  "version_number": "0.1.5",
+  "website_url": "",
+  "description": "Adds a purple glow around dropped weapons in R.E.P.O. to make them easier to find.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

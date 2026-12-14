@@ -1,0 +1,11 @@
+{
+  "namespace": "vicxelcode",
+  "name": "AmmoCounter",
+  "description": "Shows the shots left as a number on every inventory slot and next to the gun in your hand. Works with extra slots from other mods.",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ],
+  "website_url": "https://github.com/vicxelcode/ammo-counter",
+  "FullName": "vicxelcode-AmmoCounter"
+}

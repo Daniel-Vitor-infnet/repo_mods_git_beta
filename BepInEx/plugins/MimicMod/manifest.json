@@ -1,0 +1,9 @@
+{
+  "name": "MimicMod",
+  "version_number": "1.0.2",
+  "website_url": "https://github.com/borsboomT/RepoModTest",
+  "description": "Adds Saboteur Mimics to R.E.P.O. that disguise as teammates, match player movement/animations/eyes, open doors & cupboards, selectively replay player voice chat, sabotage valuables unobserved, and shove players into hazards.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

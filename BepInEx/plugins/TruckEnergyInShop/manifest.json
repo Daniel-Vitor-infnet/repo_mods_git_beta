@@ -1,0 +1,9 @@
+{
+    "name": "TruckEnergyInShop",
+    "version_number": "1.0.1",
+    "website_url": "https://discord.gg/tK2Gkwfv6e",
+    "description": "Shows the truck energy in the shop, where the game shows it empty. With crystal marks, a \"4/10 crystals\" count and the crystals you buy in their own color.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}

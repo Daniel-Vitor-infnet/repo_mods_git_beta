@@ -1,0 +1,10 @@
+{
+  "name": "SimpleTruckCompass",
+  "version_number": "1.0.3",
+  "website_url": "https://github.com/dan0dbfe/Repo-SimpleTruckCompass",
+  "description": "Adds map pointer to truck when you are not in it. Works with minimap mods",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "REPOModding-REPOConfig-1.2.7"
+  ]
+}

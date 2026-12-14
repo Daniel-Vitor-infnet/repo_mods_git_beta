@@ -1,0 +1,9 @@
+{
+    "name": "PlayerVolumeSaver",
+    "version_number": "1.3.0",
+    "website_url": "https://discord.gg/tK2Gkwfv6e",
+    "description": "Remembers the voice volume you set for each player (by Steam ID) and applies it automatically every time you play with them again. Shared by all your mod profiles.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}

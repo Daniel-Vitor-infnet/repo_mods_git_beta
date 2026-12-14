@@ -1,0 +1,9 @@
+{
+  "name": "FlashlightFocus",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Client-side flashlight focus: hold E + mouse wheel to adjust the beam, press X to toggle it. Keeps the vanilla flashlight model. English / Chinese.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

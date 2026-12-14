@@ -1,0 +1,9 @@
+{
+  "name": "NetworkSync",
+  "version_number": "0.4.4",
+  "website_url": "",
+  "description": "Fixes R.E.P.O. networking so co-op feels like singleplayer - no grab lag, no cart loot desync, smooth players and enemies.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

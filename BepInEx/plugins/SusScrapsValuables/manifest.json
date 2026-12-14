@@ -1,0 +1,9 @@
+{
+  "name": "SusScrapsValuables",
+  "description": "Adds 87 Valuables from games such as Warframe, Resident Evil, Dark Souls/Elden Ring, Destiny, Modded Minecraft, Legos, Valorant, League of Legends, Half Life, Helldivers and More! ",
+  "version_number": "1.0.7",
+  "dependencies": [
+    "Zehs-REPOLib-4.0.1"
+  ],
+  "website_url": ""
+}
