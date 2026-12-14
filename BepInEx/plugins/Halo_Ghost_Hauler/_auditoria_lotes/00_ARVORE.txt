@@ -1,0 +1,9 @@
+===== RESUMO DO PACOTE =====
+Arquivos: 1 | Linhas totais: 10 | Tokens estimados: ~120
+Partes geradas: 1 (teto efetivo: 3500 linhas/parte)
+
+===== TOP 10 MAIORES ARQUIVOS =====
+    10 linhas | [parte_01   ] | manifest.json
+
+===== ARVORE COMPLETA =====
+[parte_01   ]     10 linhas | manifest.json
