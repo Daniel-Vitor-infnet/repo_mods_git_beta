@@ -1,0 +1,10 @@
+{
+  "name": "Weeping_Angel_Renewed",
+  "version_number": "2.0.3",
+  "website_url": "https://thunderstore.io/c/repo/p/Omniscye/",
+  "description": "A renewed Weeping Angel enemy for REPO that freezes when watched, hunts when unseen, and brings creepy statue chaos back to your runs.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

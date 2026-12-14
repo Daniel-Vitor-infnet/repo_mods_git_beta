@@ -14,10 +14,10 @@
                       "sha256":  "2d30abd51002a26f6e98dc38d983d373ce7b3afc875482bf0335df018ad328eb"
                   },
                   {
-                      "path":  "BepInEx/plugins/Cats/Cats.repobundle",
-                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Cats__Cats.repobundle",
-                      "size":  127833555,
-                      "sha256":  "b5612f85be48e62955ccd263631cc4a112bf422b65aa74d82a1d74a9405ca040"
+                      "path":  "BepInEx/plugins/Eberk-Cats/Cats.repobundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Eberk-Cats__Cats.repobundle",
+                      "size":  132354424,
+                      "sha256":  "ba9750b76174f69472e4cdeb0cd163fa247f3941f1e9155716bd361487b44246"
                   },
                   {
                       "path":  "BepInEx/plugins/The_Scratching_Post/The_Scratching_Post.repobundle",
