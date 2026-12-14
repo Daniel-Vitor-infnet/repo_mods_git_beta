@@ -1,0 +1,11 @@
+{
+  "name": "LateJoinPlus",
+  "version_number": "1.2.2",
+  "website_url": "https://discord.gg/vQgfd6fMcy",
+  "description": "For R.E.P.O v0.5.1. Late join for unmodded players, the Admin panel, moderators and lobby protection. Phone with calls, messages and games. Only the host needs it for late joining.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "REPOModding-MenuLib-2.6.0",
+    "RicketyWrecked-REPO_Fixes_Antispam_Latency_Fix-1.3.10"
+  ]
+}
