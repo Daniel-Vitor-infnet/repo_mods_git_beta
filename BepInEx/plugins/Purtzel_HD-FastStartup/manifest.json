@@ -1,0 +1,9 @@
+{
+    "name": "FastStartup",
+    "version_number": "1.0.0",
+    "website_url": "https://discord.gg/tK2Gkwfv6e",
+    "description": "Skips the semiwork logo and the photosensitivity warning at game start. The main menu and its camera are there right away, without waiting, sliding or panning.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}
