@@ -2,6 +2,12 @@
     "tag":  "large-assets",
     "files":  [
                   {
+                      "path":  "BepInEx/grafico/Qualidade/Vippy-REPOFidelity/nvngx_dlssnr.dll",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__grafico__Qualidade__Vippy-REPOFidelity__nvngx_dlssnr.dll",
+                      "size":  165840496,
+                      "sha256":  "e16bcf15e16e13f527491cdf7845b2fe6521a738d8f7c9c721866a8496e1fc8e"
+                  },
+                  {
                       "path":  "BepInEx/plugins/Backrooms/Backrooms.repobundle",
                       "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Backrooms__Backrooms.repobundle",
                       "size":  156607826,
