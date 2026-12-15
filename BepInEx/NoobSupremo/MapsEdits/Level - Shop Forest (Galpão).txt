@@ -1,0 +1,15 @@
+# ExpandedShop Preset v2.12
+BIOME|Level - Shop Forest
+NO_MORESHOP_SHELVES|1
+SEED|1084060949
+MODULE|Module - Shop - DE - Car Service
+MODULE|Module - Shop - N - Center Extract
+MODULE|Module - Shop - S - Cosmetic Machine 01
+MODULE|Start Room - Shop Forest - 1
+GRIDTILE|9|0|0|4|Module - Shop - S - Cosmetic Machine 01|270
+GRIDTILE|10|0|1|0|Module - Shop - N - Center Extract|180
+GRIDTILE|10|1|0|2|Module - Shop - DE - Car Service|0
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/LEFT#0|Not Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/RIGHT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/TOP#0|Connected

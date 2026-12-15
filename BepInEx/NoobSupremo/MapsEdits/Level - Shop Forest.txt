@@ -1,0 +1,77 @@
+# ExpandedShop SAVE ALL Preset v2.8
+BIOME|Level - Shop Forest
+NO_MORESHOP_SHELVES|0
+SEED|1472049897
+MODULE|Module - Shop - DE - Diner
+MODULE|Module - Shop - N - Middle Stands
+MODULE|Module - Shop - S - Cosmetic Machine 01
+MODULE|Start Room - Shop Forest - 2
+GRIDTILE|9|0|0|2|Module - Shop - DE - Diner|270
+GRIDTILE|10|0|1|0|Module - Shop - N - Middle Stands|270
+GRIDTILE|10|1|0|4|Module - Shop - S - Cosmetic Machine 01|0
+SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/BOT|Not Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/RIGHT|Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/TOP|Connected
+SWITCH|Level Generator/Level/Module - Shop - N - Middle Stands/WALLS/LEFT|Connected
+HIDE|Shop prop coffee machine (1)|-18.927|1.861|7.170
+HIDE|Shop prop coffee machine (2)|-19.793|1.861|7.170
+HIDE|Shop prop hotdog machine|-17.696|1.463|7.196
+HIDE|Cardboard box|-17.876|0.264|7.049
+HIDE|Plate (2)|-18.969|0.264|6.965
+HIDE|Plate Stack (11)|-19.570|0.775|7.105
+HIDE|Plate Stack (13)|-20.192|0.604|7.105
+HIDE|Plate Stack (9)|-19.570|0.604|7.105
+HIDE|Plate Stack (12)|-19.570|0.437|7.105
+HIDE|Plate Stack (4)|-20.192|0.437|7.105
+HIDE|Plate Stack (6)|-20.192|0.264|7.105
+HIDE|Plate Stack (10)|-20.801|0.437|7.105
+HIDE|Coffee Maker|-20.761|1.463|6.782
+HIDE|Plate Stack (8)|-20.801|0.604|7.105
+HIDE|Plate Stack (5)|-20.801|0.264|7.105
+HIDE|Ceramic Cup|-17.006|0.264|7.036
+HIDE|Ceramic Cup (1)|-16.935|0.264|7.240
+HIDE|Shop Chair (1)|-16.354|0.000|8.123
+HIDE|Shop Chair (2)|-15.298|0.000|8.046
+HIDE|Shop Chair (3)|-14.224|0.000|8.037
+HIDE|cashiers desk (2)|-13.336|0.000|6.680
+HIDE|Shop Cash register|-13.454|1.463|7.035
+HIDE|Shop Cash register (1)|-11.811|1.463|7.035
+HIDE|Cardboard box (1)|-11.414|0.264|7.136
+HIDE|Short Metal Cup (2)|-15.531|0.497|7.269
+HIDE|Beer Bottle (3)|-15.747|0.264|7.265
+HIDE|Beer Bottle (1)|-15.747|0.264|7.083
+HIDE|Beer Bottle (2)|-15.768|0.264|6.878
+HIDE|Short Metal Cup (3)|-15.531|0.674|7.269
+HIDE|Short Metal Cup (1)|-15.531|0.616|7.269
+HIDE|Short Metal Cup (8)|-15.531|0.555|7.269
+HIDE|Short Metal Cup (5)|-15.531|0.441|7.269
+HIDE|Short Metal Cup (7)|-15.531|0.383|7.269
+HIDE|Short Metal Cup (9)|-15.531|0.322|7.269
+HIDE|Short Metal Cup (06)|-15.531|0.264|7.100
+HIDE|Short Metal Cup (4)|-15.531|0.322|7.269
+HIDE|Short Metal Cup|-15.531|0.264|7.269
+HIDE|Short Metal Cup (10)|-15.531|0.264|7.269
+HIDE|Tall Metal Cup (3)|-15.312|0.444|7.287
+HIDE|Tall Metal Cup (4)|-15.312|0.534|7.287
+HIDE|Tall Metal Cup|-15.312|0.264|7.287
+HIDE|Tall Metal Cup (2)|-15.312|0.354|7.287
+HIDE|Tall Metal Cup (1)|-15.163|0.264|7.287
+HIDE|Shop Diner Sofa (7)|-20.447|0.018|12.295
+HIDE|Shop Diner Table (2)|-19.205|0.000|12.280
+HIDE|Shop prop mustard (2)|-19.171|1.051|13.129
+HIDE|Shop prop ketchup|-19.501|1.084|13.275
+HIDE|Shop prop tissues (3)|-19.151|1.084|13.493
+HIDE|Shop Diner Sofa (5)|-17.866|0.018|12.295
+HIDE|cashiers desk (1)|-18.558|0.000|6.680
+HIDE|Plate Stack (7)|-19.570|0.264|7.105
+HIDE|Soda Shelf|6.760|0.000|4.190
+HIDE|Shop Wall 01 - 1x0.5 - Main (11)|-15.000|0.000|5.000
+HIDE|Shop Wall 01 - 1x0.5 - Main (10)|-15.000|0.000|2.500
+HIDE|Arctic Beam (8)|-14.838|2.009|1.857
+PROP|custom_soda_shelf|-17.327|0.000|5.658|0.00|90.00|0.00|1.103|0.997|0.729
+PROP|valuable_shelf_custom|-18.983|0.000|0.457|0.00|0.00|0.00|1.000|0.800|1.000
+PROP|valuable_shelf_custom|-18.994|0.000|4.506|0.00|180.00|0.00|1.000|0.800|1.000
+PROP|SCENE:Floor 01 (23)|-17.830|16.543|10.807|0.00|270.00|0.00|1.000|1.000|0.750
+PROP|custom_soda_shelf|6.583|0.000|4.244|0.00|0.00|0.00|1.103|0.997|0.729
+FUNC|EXTRACTION|Extraction Point|-18.593|0.000|12.383|0.00|180.00|0.00|1.000|1.000|1.000
+FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|-11.548|3.900|12.310|0.00|180.00|0.00|0.500|0.500|0.500
