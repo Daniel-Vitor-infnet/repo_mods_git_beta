@@ -1,0 +1,9 @@
+{
+  "name": "The_Amazing_Digital_Valuables",
+  "description": "Adds 51 Valuables from The Amazing Digital Circus to R.E.P.O.",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "Zehs-REPOLib-4.5.1"
+  ],
+  "website_url": ""
+}
