@@ -2,17 +2,18 @@
 BIOME|Level - Shop Harbor
 NO_MORESHOP_SHELVES|1
 SEED|461611926
+MODULEAMOUNT|1
 MODULE|Module - Shop - DE - Attic above diner
 MODULE|Module - Shop - N - Center Extract
 MODULE|Module - Shop - S - Cosmetic Machine 01
 MODULE|Start Room - Shop Harbor - 1
-GRIDTILE|10|0|1|0|Module - Shop - N - Center Extract|270
-GRIDTILE|10|1|0|2|Module - Shop - S - Cosmetic Machine 01|0
-GRIDTILE|11|0|0|4|Module - Shop - DE - Attic above diner|90
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/LEFT#0|Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/TOP#0|Not Connected
+GRIDTILE|10|0|1|0|Module - Shop - N - Center Extract|270|5|1|1|1|0
+GRIDTILE|10|1|0|2|Module - Shop - S - Cosmetic Machine 01|0|2|0|0|1|0
+GRIDTILE|11|0|0|4|Module - Shop - DE - Attic above diner|90|2|0|0|0|1
 SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/RIGHT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/BOT#0|Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/TOP#0|Not Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/WALLS#0/LEFT#0|Connected
 MOVE|Extraction Point|0.000|0.000|7.500|0.250|0.000|7.600|0.00|180.00|0.00|1.158|1.158|1.158|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/EXTRACTION#0/Extraction Point#0
 MOVE|INSIDE|15.000|0.000|7.500|15.000|0.000|7.550|0.00|90.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/---- Level ------------#0/WALLS#0/INSIDE#0
 HIDE|Wall - 1x1 - Flat|20.000|4.000|9.050|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/---- Level ------------#0/WALLS#0/INSIDE#0/Wall 01 - 1x1 - Main (12)#0/Wall - 1x1 - Flat#0|19.950|5.000|10.595
@@ -52,6 +53,11 @@ PROP|SCENE:Wall - 1x1 - Flat|15.223|4.138|9.145|0.00|359.00|0.00|1.000|0.500|0.6
 PROP|SCENE:Floor - 1x1 - Diagonal (3)|15.374|5.911|8.797|0.00|90.00|0.00|1.000|-1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/FLOOR#0/Floor - 1x1 - Diagonal (3)#0
 PROP|SCENE:Floor - 1x1 - Diagonal (3)|20.074|5.913|8.942|0.00|135.00|0.00|1.000|-1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/FLOOR#0/Floor - 1x1 - Diagonal (3)#0
 PROP|valuable_shelf_custom|17.648|4.000|6.252|0.00|0.00|0.00|1.000|0.800|1.000
-FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|20.587|3.974|11.932|0.00|240.00|0.00|0.500|0.500|0.500
-FUNC|EXTRACTION|Extraction Point|10.290|0.000|13.216|0.00|90.00|0.00|1.158|1.158|1.158
-FUNC|MIRROR|Shop Mirror|0.073|2.486|-14.022|0.00|358.00|0.00|1.702|1.170|1.631
+PROP|SCENE:Wall 01 - 1x1 - Main (14)|20.100|3.896|9.109|0.00|270.00|0.00|0.642|0.500|1.000|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/---- Level ------------#0/WALLS#0/INSIDE#0/Wall 01 - 1x1 - Main (14)#0
+PROP|SCENE:Shoe (1)|15.697|4.002|10.028|0.00|266.56|0.00|1.327|1.327|1.327|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/Shoe (1)#0
+PROP|SCENE:Shoe (1)|15.741|4.002|11.610|0.00|311.56|0.00|1.327|1.327|1.327|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/Shoe (1)#0
+PROP|SCENE:SprayCan|15.623|3.998|9.645|0.00|90.00|0.00|1.011|1.011|1.011|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/SprayCan#0
+PROP|SCENE:SprayCan|15.696|3.998|10.926|0.00|90.00|0.00|1.011|1.011|1.011|Level Generator#0/Level#0/Module - Shop - DE - Attic above diner#0/SprayCan#0
+FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|20.587|3.974|11.932|0.00|240.00|0.00|0.500|0.500|0.500|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/Shop Shopkeeper WIP#0
+FUNC|EXTRACTION|Extraction Point|10.290|0.000|13.216|0.00|90.00|0.00|1.158|1.158|1.158|Level Generator#0/Level#0/Module - Shop - N - Center Extract#0/EXTRACTION#0/Extraction Point#0
+FUNC|MIRROR|Shop Mirror|0.073|2.486|-14.022|0.00|358.00|0.00|1.702|1.170|1.631|Level Generator#0/Level#0/Module - Shop - S - Cosmetic Machine 01#0/---- Level ------------#0/Shop Mirror#0

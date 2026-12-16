@@ -2,18 +2,18 @@
 BIOME|Level - Shop Forest
 NO_MORESHOP_SHELVES|1
 SEED|1472049897
+MODULEAMOUNT|1
 MODULE|Module - Shop - DE - Diner
 MODULE|Module - Shop - N - Middle Stands
 MODULE|Module - Shop - S - Cosmetic Machine 01
 MODULE|Start Room - Shop Forest - 2
-GRIDTILE|9|0|0|2|Module - Shop - DE - Diner|270
-GRIDTILE|10|0|1|0|Module - Shop - N - Middle Stands|270
-GRIDTILE|10|1|0|4|Module - Shop - S - Cosmetic Machine 01|0
+GRIDTILE|9|0|0|2|Module - Shop - DE - Diner|270|2|0|1|0|0
+GRIDTILE|10|0|1|0|Module - Shop - N - Middle Stands|270|5|1|0|1|1
+GRIDTILE|10|1|0|4|Module - Shop - S - Cosmetic Machine 01|0|2|0|0|1|0
 SWITCH|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/WALLS#0/TOP#0|Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/WALLS#0/LEFT#0|Connected
-SWITCH|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/WALLS#0/BOT#0|Not Connected
 SWITCH|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/WALLS#0/RIGHT#0|Connected
-MOVE|Extraction Point|5.000|0.000|12.500|5.000|0.000|12.500|0.00|225.00|0.00|1.340|1.340|1.340|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/EXTRACTION#0/Extraction Point#0
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/WALLS#0/BOT#0|Not Connected
+SWITCH|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/WALLS#0/LEFT#0|Connected
 HIDE|Shop prop coffee machine (1)|-18.927|1.861|7.170|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Shop prop coffee machine (1)#0|-18.927|1.861|7.185
 HIDE|Shop prop coffee machine (2)|-19.793|1.861|7.170|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Shop prop coffee machine (2)#0|-19.793|1.861|7.185
 HIDE|Shop prop hotdog machine|-17.696|1.463|7.196|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Shop prop hotdog machine#0|-17.696|1.775|7.174
@@ -69,17 +69,14 @@ HIDE|Soda Shelf|6.760|0.000|4.190|Level Generator#0/Level#0/Module - Shop - N - 
 HIDE|Shop Wall 01 - 1x0.5 - Main (11)|-15.000|0.000|5.000|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/---- Level ------------#0/WALLS#0/INSIDE#0/Shop Wall 01 - 1x0.5 - Main (11)#0|-14.950|2.000|3.750
 HIDE|Shop Wall 01 - 1x0.5 - Main (10)|-15.000|0.000|2.500|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/---- Level ------------#0/WALLS#0/INSIDE#0/Shop Wall 01 - 1x0.5 - Main (10)#0|-14.950|2.000|1.250
 HIDE|Arctic Beam (8)|-14.838|2.009|1.857|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Arctic Beam (8)#0|-14.838|2.009|1.857
-HIDE|Cube (4)|-16.270|0.810|11.642|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Shop Diner Sofa (8)#0/Cube (4)#0|-16.270|0.810|11.642
-HIDE|Shop Diner Sofa (8)|-16.433|0.018|12.295|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Shop Diner Sofa (8)#0|-16.472|0.782|12.295
 HIDE|Museum Wall Decal - 1x1 - Grime Stacked 06|-14.902|3.177|3.099|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Museum Wall Decal - 1x1 - Grime Stacked 06#0|-14.900|-4.599|3.029
-HIDE|Museum Wall Decal - 1x1 - Grime Stacked 04|-14.900|2.056|4.190|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Museum Wall Decal - 1x1 - Grime Stacked 04#0|-14.899|1.785|4.159
-HIDE|Museum Wall Decal - 1x1 - Grime Stacked 04 (1)|-14.900|2.924|1.131|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Museum Wall Decal - 1x1 - Grime Stacked 04 (1)#0|-14.899|2.722|1.074
 HIDE|Museum Wall Decal - 2x1 - Grime Stacked 02 (1)|-14.894|0.104|0.517|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Museum Wall Decal - 2x1 - Grime Stacked 02 (1)#0|-14.893|0.104|0.491
+HIDE|Museum Wall Decal - 1x1 - Grime Stacked 04 (1)|-14.900|2.924|1.131|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Museum Wall Decal - 1x1 - Grime Stacked 04 (1)#0|-14.899|2.722|1.074
+HIDE|Museum Wall Decal - 1x1 - Grime Stacked 04|-14.900|2.056|4.190|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/Museum Wall Decal - 1x1 - Grime Stacked 04#0|-14.899|1.785|4.159
 PROP|custom_soda_shelf|-17.327|0.000|5.658|0.00|90.00|0.00|1.103|0.997|0.729
 PROP|valuable_shelf_custom|-18.983|0.000|0.457|0.00|0.00|0.00|1.000|0.800|1.000
 PROP|valuable_shelf_custom|-18.994|0.000|4.506|0.00|180.00|0.00|1.000|0.800|1.000
 PROP|SCENE:Floor 01 (23)|-17.830|16.543|10.807|0.00|270.00|0.00|1.000|1.000|0.750|Level Generator#0/Level#0/Module - Shop - DE - Diner#0/---- Level ------------#0/FLOOR#0/Floor 01 (23)#0
 PROP|custom_soda_shelf|6.583|0.000|4.244|0.00|0.00|0.00|1.103|0.997|0.729
-FUNC|EXTRACTION|Extraction Point|-17.943|0.050|12.083|0.00|180.00|0.00|1.276|1.276|1.276
-FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|-11.548|3.900|12.310|0.00|180.00|0.00|0.500|0.500|0.500
-FUNC|MIRROR|Shop Mirror|-0.090|2.428|-14.022|0.00|0.00|0.00|1.000|1.000|1.000
+FUNC|EXTRACTION|Extraction Point|-18.593|0.000|12.383|0.00|180.00|0.00|1.000|1.000|1.000|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/EXTRACTION#0/Extraction Point#0
+FUNC|DISCOUNT_ROBOT|Shop Shopkeeper WIP|-11.548|3.900|12.310|0.00|180.00|0.00|0.500|0.500|0.500|Level Generator#0/Level#0/Module - Shop - N - Middle Stands#0/Shop Shopkeeper WIP#0
