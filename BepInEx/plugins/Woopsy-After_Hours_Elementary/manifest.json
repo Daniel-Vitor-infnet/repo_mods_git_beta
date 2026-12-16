@@ -1,11 +1,11 @@
 {
   "name": "After_Hours_Elementary",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "",
   "description": "The final bell has rung. Explore an abandoned elementary school filled with forgotten treasures, hidden secrets, and something that never left. Currently in beta.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.1",
-    "Woopsy-The_Seraph-1.0.0"
+    "Woopsy-The_Seraph-1.0.1"
   ]
 }

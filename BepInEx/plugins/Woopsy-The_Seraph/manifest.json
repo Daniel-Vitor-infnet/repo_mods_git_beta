@@ -1,0 +1,10 @@
+{
+  "name": "The_Seraph",
+  "version_number": "1.0.1",
+  "website_url": "",
+  "description": "When the choir begins, judgment follows. A mysterious celestial entity whose beauty conceals its merciless nature.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}
