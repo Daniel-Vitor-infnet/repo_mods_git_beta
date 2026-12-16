@@ -1,9 +1,0 @@
-{
-  "name": "BetterView",
-  "version_number": "5.4.0",
-  "website_url": "",
-  "description": "【Client MOD】Improves distant visibility, zoom, glow enhancement, and clean visual quality.超綺麗にし見やすくするMOD",
-  "dependencies": [
-    "BepInEx-BepInExPack-5.4.2100"
-  ]
-}
