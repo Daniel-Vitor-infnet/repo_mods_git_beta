@@ -28,3 +28,4 @@ com.nlp-core-team.repooptimizer.cfg; [Rendering]; EnableLodControl; false; false
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableShadowCascades; false; true
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableLodCrossFade; true; true
 com.nlp-core-team.repooptimizer.cfg; [Rendering]; DisableCameraHdr; false; true
+../NoobSupremo/NoobFix/NoobFix.cfg; [0. Geral]; Otimizacao de Mapa; true; true
