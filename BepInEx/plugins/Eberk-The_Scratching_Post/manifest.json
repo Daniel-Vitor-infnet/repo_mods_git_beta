@@ -1,7 +1,7 @@
 {
   "name": "The_Scratching_Post",
   "description": "An abandoned hotel made for cats and equiped with ammenities",
-  "version_number": "1.1.0",
+  "version_number": "1.1.1",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.2",
