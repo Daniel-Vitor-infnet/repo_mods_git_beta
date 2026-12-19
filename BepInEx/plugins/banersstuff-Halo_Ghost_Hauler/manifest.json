@@ -1,0 +1,10 @@
+{
+  "name": "Halo_Ghost_Hauler",
+  "version_number": "0.7.0",
+  "website_url": "",
+  "description": "Pilot a Ghost with a pulsing hover engine, speed-sensitive thrust and twin plasma cannons. Strafe in any direction and carry $40,000 in loot.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}
