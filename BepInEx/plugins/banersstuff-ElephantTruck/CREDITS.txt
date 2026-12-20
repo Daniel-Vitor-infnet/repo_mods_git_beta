@@ -1,0 +1,53 @@
+Elephant Truck 0.3.0
+
+Elephant source model: vehicleshumangroundelephant
+Creator: jameslucino117
+Creator page: https://sketchfab.com/jameslucino117
+Source: https://sketchfab.com/3d-models/vehicleshumangroundelephant-7d0cc9dcb95c4f318221b7f5cc6e9d3d
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Modifications: combined the open green interior and colour treatment with the
+enclosed hull; added track-belt animation, doorway bridging and an upper landing;
+adapted the model's fit and collision for R.E.P.O.; connected the replacement
+to the original truck's door, dock, controls, and scene lifecycle.
+Version 0.2 adds rear armor screens, the grey donor's diagonal front panel,
+paired lever stations and a three-second hinged loading ramp. Original game
+glass materials are referenced at runtime and are not included in the package.
+Version 0.2.1 replaces the ramp levers with fitted versions of the original
+shop button podiums. The game meshes, textures and materials are referenced
+from the installed game at runtime. Shop purchase scripts are not copied.
+Version 0.2.2 mounts the red buttons and bezels directly on the rear frame
+with original wall plates and red and green ramp position indicators.
+Version 0.2.3 closes the gaps around the metal floor, upper walkways, cabin
+and ramp with fitted plates, wall trim and a full-width rear sill.
+Version 0.2.4 mounts the game's Taxman screen, item shelf, lights, cameras,
+level counter, healer and charging station in the Elephant at runtime.
+Version 0.2.5 centers the enlarged Taxman above the rear door and fits the
+live round display inside a custom monitor on a hinged cabin wall arm.
+Version 0.2.6 removes a loose cabin pipe from the enclosed hull, adjusts
+the charger, restores the original screen size and trims the upper item
+stand at runtime. The original stand mesh stays in the game installation.
+Version 0.2.7 cuts back the upper ramp wall, widens the rear catwalk near
+the enlarged Taxman display, mounts both cameras on the right ceiling
+and fits the charging tray to the width of the lower console screen.
+
+Version 0.2.8 aligns the menu truck's lights with the Elephant's lamp
+clusters and adds a glow to the upper lenses and roof lamp.
+
+Version 0.2.9 removes the two dock walls and their ribs, places the cameras
+in opposite corners of the hold and extends the grey catwalk finish over
+the former diamond plate.
+Version 0.2.10 adds enemy routes to both decks and the driver's cabin,
+with an entrance that follows the position of the rear ramp.
+
+Version 0.3.0 adds articulated supports, folding landing plates, a roof
+hatch, telescoping crane sections, lamps, shelf edges and a charger rim.
+
+The model license applies to the attributed model and its adapted geometry and
+textures. This mod is an unofficial fan project. Attribution does not imply
+endorsement by the model creator or the owners of R.E.P.O. or Halo.
+
+R.E.P.O. game assemblies and assets, BepInEx, and third-party mod assemblies are
+not included. BepInExPack 5.4.2305 is an external installation dependency.
+

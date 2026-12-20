@@ -1,0 +1,9 @@
+{
+  "name": "DeadPlayerDrone",
+  "version_number": "0.3.0",
+  "website_url": "https://gitlab.com/esn_personnal/repo-drone",
+  "description": "Dead players fly a drone that scouts, lures monsters with an alarm and shows LED signs to the team, with a fast FPV mode. The head still works as in the normal game. Every player needs the mod.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

@@ -1,0 +1,59 @@
+Halo Elephant Cart
+
+Original model "vehicleshumangroundelephant" by jameslucino117
+https://sketchfab.com/jameslucino117
+https://sketchfab.com/3d-models/vehicleshumangroundelephant-7d0cc9dcb95c4f318221b7f5cc6e9d3d
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Adapted from the supplied model and the olive Elephant Truck 0.2.7 by banersstuff.
+https://thunderstore.io/c/repo/p/banersstuff/ElephantTruck/
+
+The truck conversion combined the olive interior and enclosed hull, fitted
+the lower front hatch and rebuilt the rear entrance. The cart reopens the
+rear roof, restores the reference's open side panels, keeps the diagonal
+front hatch, fixes the tailgate shut and fits a lined cargo bed. It restores
+the cabin ramp, opens the lower passage and adds a grated crossing in the
+middle without the walkway along the side wall. The tracks,
+collision and scale have been adapted to the game's cart. The attributed
+model and its adapted geometry are available under CC BY 4.0.
+
+The mod animates the Elephant's two original control sticks and builds the
+rear counter housing. The crane uses the model's pedestal, housing, boom,
+head and pulley block with new telescoping sections, chain and hook.
+Elephant Truck supplies materials at runtime. The cart
+uses its own slightly clearer copy of the truck's windshield glass.
+The installed game supplies the cart components, multiplayer handle, value
+display, red shop switch and Xbox button icons at runtime. The mod archive
+excludes R.E.P.O. assemblies and assets, BepInEx and Elephant Truck.
+
+Vulcan model
+
+"HALO MEGA UNSC Vulcan Turret (Legacy)" by TimotheosFraser
+https://sketchfab.com/TimotheosFraser
+https://sketchfab.com/3d-models/halo-mega-unsc-vulcan-turret-legacy-8cc20f5b0bfe4d33a1a53c12256357b1
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Textures from "Weapons > Human > MMG" by jameslucino117
+https://sketchfab.com/jameslucino117
+https://sketchfab.com/3d-models/weaponshumanmmg-b9973b6a252348acb05c2898489ff797
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The adaptation removes the rear handle and green stand, closes the rear
+panel and replaces the square mount with a round one. It remaps the
+textures to match the Elephant's olive paint, stripes and worn metal.
+Both cart mounts use the same adapted model at half its original cart size.
+The adapted Vulcan model and textures are shared under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Sound
+
+This Halo Reach clip inspired the timing and tone of the sound effect.
+https://www.youtube.com/watch?v=AItlvnV2RZ0
+The mod synthesizes an original sound. It includes no audio from the clip.
+
+This is an unofficial fan project with AI-assisted code and modeling.
+Halo belongs to Microsoft. R.E.P.O. belongs to semiwork. No endorsement by
+the model creators, Microsoft or semiwork is implied.

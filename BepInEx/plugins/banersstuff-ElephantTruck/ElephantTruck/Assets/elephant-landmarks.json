@@ -1,0 +1,2225 @@
+{
+  "format": "ELPH",
+  "version": 1,
+  "source": "elephant-combined.glb",
+  "coordinates": "+Z forward, +Y up, tread contact Y=0; dimensions in source metres",
+  "sourceTreadGroundOffset": 0.7091969847679138,
+  "rearThreshold": [
+    0,
+    2.057425,
+    -14.506983757019043
+  ],
+  "rearThresholdX": 0,
+  "rearThresholdY": 2.057425,
+  "rearThresholdZ": -14.506983757019043,
+  "cargoFloorY": 2.045425,
+  "cargoFloorRearEdgeZ": -13.4055686,
+  "rearDoorZ": -14.506983757019043,
+  "rampHeight": 5.48779821395874,
+  "rampWidth": 4.7,
+  "rampDuration": 3.0,
+  "rampOpenAngle": -99.0,
+  "rearOpeningMin": [
+    -3.000283203125,
+    2.045425,
+    -14.506983757019043
+  ],
+  "rearOpeningMax": [
+    3.0002841567993164,
+    9.214601516723633,
+    -14.506983757019043
+  ],
+  "rearOpeningWidth": 6.000567359924316,
+  "rearOpeningHeight": 7.169176516723633,
+  "cargoInteriorWidth": 9.667779,
+  "cargoInteriorMinX": -5.0198,
+  "cargoInteriorMaxX": 4.64798,
+  "upperDeckY": 6.321905,
+  "upperLandingY": 6.333905,
+  "cockpitFloorY": 7.437433,
+  "boundsMin": [
+    -8.27708625793457,
+    0.0,
+    -20.50698471069336
+  ],
+  "boundsMax": [
+    8.8121976852417,
+    13.387636184692383,
+    15.672155380249023
+  ],
+  "frontZ": 15.672155380249023,
+  "bodyWidth": 17.08928394317627,
+  "trackGroundY": 0,
+  "sourceDoorPartCount": 2,
+  "trackUnits": 4,
+  "trackBeltCount": 8,
+  "tracks": [
+    {
+      "name": "Track belt 00 - left front",
+      "partIndex": 28,
+      "trackUnit": 0,
+      "unit": 0,
+      "uPerSourceMeter": -0.18122287743310453,
+      "uvPerSourceMetre": -0.18122287743310453,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        -7.262138366699219,
+        1.9669532775878906e-06,
+        0.5038723945617676
+      ],
+      "boundsMax": [
+        -4.844751358032227,
+        2.974888801574707,
+        5.5239362716674805
+      ],
+      "phasePerSourceMetre": -0.18122287743310453,
+      "topUVGradient": 0.18122287743310453
+    },
+    {
+      "name": "Track belt 01 - left front",
+      "partIndex": 29,
+      "trackUnit": 0,
+      "unit": 0,
+      "uPerSourceMeter": -0.18122289450405513,
+      "uvPerSourceMetre": -0.18122289450405513,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        -7.262138366699219,
+        1.9669532775878906e-06,
+        5.88791036605835
+      ],
+      "boundsMax": [
+        -4.844751358032227,
+        2.974888801574707,
+        10.908451080322266
+      ],
+      "phasePerSourceMetre": -0.18122289450405513,
+      "topUVGradient": 0.18122289450405513
+    },
+    {
+      "name": "Track belt 02 - left rear",
+      "partIndex": 30,
+      "trackUnit": 1,
+      "unit": 1,
+      "uPerSourceMeter": -0.1812228471253157,
+      "uvPerSourceMetre": -0.1812228471253157,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        -7.621589660644531,
+        1.9669532775878906e-06,
+        -13.627971649169922
+      ],
+      "boundsMax": [
+        -5.20445442199707,
+        2.974888801574707,
+        -8.607906341552734
+      ],
+      "phasePerSourceMetre": -0.1812228471253157,
+      "topUVGradient": 0.1812228471253157
+    },
+    {
+      "name": "Track belt 03 - left rear",
+      "partIndex": 31,
+      "trackUnit": 1,
+      "unit": 1,
+      "uPerSourceMeter": -0.18122287429885842,
+      "uvPerSourceMetre": -0.18122287429885842,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        -7.621589660644531,
+        1.9669532775878906e-06,
+        -8.233409881591797
+      ],
+      "boundsMax": [
+        -5.20445442199707,
+        2.974888801574707,
+        -3.213346481323242
+      ],
+      "phasePerSourceMetre": -0.18122287429885842,
+      "topUVGradient": 0.18122287429885842
+    },
+    {
+      "name": "Track belt 04 - right front",
+      "partIndex": 32,
+      "trackUnit": 2,
+      "unit": 2,
+      "uPerSourceMeter": -0.18122287743310453,
+      "uvPerSourceMetre": -0.18122287743310453,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        4.833889961242676,
+        0.0,
+        0.5038723945617676
+      ],
+      "boundsMax": [
+        7.251276016235352,
+        2.974886894226074,
+        5.5239362716674805
+      ],
+      "phasePerSourceMetre": -0.18122287743310453,
+      "topUVGradient": 0.18122287743310453
+    },
+    {
+      "name": "Track belt 05 - right front",
+      "partIndex": 33,
+      "trackUnit": 2,
+      "unit": 2,
+      "uPerSourceMeter": -0.18122289450405513,
+      "uvPerSourceMetre": -0.18122289450405513,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        4.833889961242676,
+        0.0,
+        5.88791036605835
+      ],
+      "boundsMax": [
+        7.251276016235352,
+        2.974886894226074,
+        10.908451080322266
+      ],
+      "phasePerSourceMetre": -0.18122289450405513,
+      "topUVGradient": 0.18122289450405513
+    },
+    {
+      "name": "Track belt 06 - right rear",
+      "partIndex": 34,
+      "trackUnit": 3,
+      "unit": 3,
+      "uPerSourceMeter": -0.1812228471253157,
+      "uvPerSourceMetre": -0.1812228471253157,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        5.202180862426758,
+        0.0,
+        -13.627971649169922
+      ],
+      "boundsMax": [
+        7.619315147399902,
+        2.974886894226074,
+        -8.607906341552734
+      ],
+      "phasePerSourceMetre": -0.1812228471253157,
+      "topUVGradient": 0.1812228471253157
+    },
+    {
+      "name": "Track belt 07 - right rear",
+      "partIndex": 35,
+      "trackUnit": 3,
+      "unit": 3,
+      "uPerSourceMeter": -0.18122287429885842,
+      "uvPerSourceMetre": -0.18122287429885842,
+      "uvAxis": [
+        1,
+        0
+      ],
+      "boundsMin": [
+        5.202180862426758,
+        0.0,
+        -8.233409881591797
+      ],
+      "boundsMax": [
+        7.619315147399902,
+        2.974886894226074,
+        -3.213346481323242
+      ],
+      "phasePerSourceMetre": -0.18122287429885842,
+      "topUVGradient": 0.18122287429885842
+    }
+  ],
+  "materials": [
+    {
+      "name": "beh_ramp",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_ramp-base.png",
+      "normalTexture": "elephant-beh_ramp-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_tiling_panels",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_tiling_panels-base.png",
+      "normalTexture": "elephant-beh_tiling_panels-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "military_equipment_2",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-military_equipment_2-base.png",
+      "normalTexture": "elephant-military_equipment_2-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_treads_left",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_treads_left-base.png",
+      "normalTexture": "elephant-beh_treads_left-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_wall",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_wall-base.png",
+      "normalTexture": "elephant-beh_wall-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "generator_turbine",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-generator_turbine-base.png",
+      "normalTexture": "elephant-generator_turbine-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "scorpion_hull",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-scorpion_hull-base.png",
+      "normalTexture": "elephant-scorpion_hull-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_glass",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_glass-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_console",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_console-base.png",
+      "normalTexture": "elephant-beh_console-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "quartz_light",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-quartz_light-base.png",
+      "normalTexture": "",
+      "emissionTexture": "elephant-quartz_light-emission.png",
+      "emissionColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_grate",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_grate-base.png",
+      "normalTexture": "elephant-beh_grate-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_lower_control",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_lower_control-base.png",
+      "normalTexture": "",
+      "emissionTexture": "elephant-beh_lower_control-emission.png",
+      "emissionColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_metal",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_metal-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_panels",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_panels-base.png",
+      "normalTexture": "elephant-beh_panels-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_panels2",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_panels2-base.png",
+      "normalTexture": "elephant-beh_panels2-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "beh_parts",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-beh_parts-base.png",
+      "normalTexture": "elephant-beh_parts-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "oli_b_metal",
+      "baseColor": [
+        0.44,
+        0.62,
+        0.3,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-oli_b_metal-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "oli_b_trim",
+      "baseColor": [
+        0.44,
+        0.62,
+        0.3,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-oli_b_trim-base.png",
+      "normalTexture": "elephant-oli_b_trim-normal.png",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "oli_panels2",
+      "baseColor": [
+        0.44,
+        0.62,
+        0.3,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-oli_panels2-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "oli_parts",
+      "baseColor": [
+        0.44,
+        0.62,
+        0.3,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-oli_parts-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "oli_tiling_panels",
+      "baseColor": [
+        0.44,
+        0.62,
+        0.3,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-oli_tiling_panels-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    },
+    {
+      "name": "oli_trim",
+      "baseColor": [
+        0.44,
+        0.62,
+        0.3,
+        1
+      ],
+      "metallic": 0.11999999731779099,
+      "smoothness": 0.24000000953674316,
+      "baseTexture": "elephant-oli_trim-base.png",
+      "normalTexture": "",
+      "emissionTexture": "",
+      "emissionColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "doubleSided": true
+    }
+  ],
+  "parts": [
+    {
+      "name": "Green elephant - beh_ramp",
+      "kind": 0,
+      "materialIndex": 0,
+      "trackUnit": -1,
+      "pivot": [
+        -0.35288214683532715,
+        5.765430450439453,
+        0.7968206405639648
+      ],
+      "boundsMin": [
+        -5.019803524017334,
+        2.2340707778930664,
+        -11.212162017822266
+      ],
+      "boundsMax": [
+        4.31403923034668,
+        9.29679012298584,
+        12.805803298950195
+      ],
+      "vertices": 9,
+      "triangles": 5
+    },
+    {
+      "name": "Authored rear ramp - beh_tiling_panels",
+      "kind": 3,
+      "materialIndex": 1,
+      "trackUnit": -1,
+      "pivot": [
+        2.4167556762695312,
+        0.747916579246521,
+        -11.465412139892578
+      ],
+      "boundsMin": [
+        -0.00037860870361328125,
+        -0.566798985004425,
+        -13.03203010559082
+      ],
+      "boundsMax": [
+        4.833889961242676,
+        2.0626320838928223,
+        -9.898794174194336
+      ],
+      "vertices": 22,
+      "triangles": 8
+    },
+    {
+      "name": "Green elephant - beh_tiling_panels",
+      "kind": 0,
+      "materialIndex": 1,
+      "trackUnit": -1,
+      "pivot": [
+        0.6618139743804932,
+        5.9499897956848145,
+        -0.24775123596191406
+      ],
+      "boundsMin": [
+        -5.764469623565674,
+        1.1155290603637695,
+        -15.494712829589844
+      ],
+      "boundsMax": [
+        7.08809757232666,
+        10.78445053100586,
+        14.999210357666016
+      ],
+      "vertices": 564,
+      "triangles": 299
+    },
+    {
+      "name": "Green elephant - military_equipment_2",
+      "kind": 0,
+      "materialIndex": 2,
+      "trackUnit": -1,
+      "pivot": [
+        0.20662808418273926,
+        4.065357208251953,
+        -0.7446880340576172
+      ],
+      "boundsMin": [
+        -4.61892557144165,
+        2.265688896179199,
+        -15.08864974975586
+      ],
+      "boundsMax": [
+        5.032181739807129,
+        5.865025043487549,
+        13.599273681640625
+      ],
+      "vertices": 872,
+      "triangles": 928
+    },
+    {
+      "name": "Chassis - stationary tread fittings",
+      "kind": 0,
+      "materialIndex": 3,
+      "trackUnit": -1,
+      "pivot": [
+        0.00012540817260742188,
+        2.067363977432251,
+        0.19585800170898438
+      ],
+      "boundsMin": [
+        -8.119970321655273,
+        1.2213590145111084,
+        -8.745174407958984
+      ],
+      "boundsMax": [
+        8.120221138000488,
+        2.9133689403533936,
+        9.136890411376953
+      ],
+      "vertices": 84,
+      "triangles": 60
+    },
+    {
+      "name": "Green elephant - beh_wall",
+      "kind": 0,
+      "materialIndex": 4,
+      "trackUnit": -1,
+      "pivot": [
+        0.0001266002655029297,
+        3.9977073669433594,
+        -1.084507942199707
+      ],
+      "boundsMin": [
+        -5.019803524017334,
+        2.0454249382019043,
+        -13.821199417114258
+      ],
+      "boundsMax": [
+        5.02005672454834,
+        5.9499897956848145,
+        11.652183532714844
+      ],
+      "vertices": 30,
+      "triangles": 16
+    },
+    {
+      "name": "Green elephant - generator_turbine",
+      "kind": 0,
+      "materialIndex": 5,
+      "trackUnit": -1,
+      "pivot": [
+        4.816701889038086,
+        10.497177124023438,
+        0.22763657569885254
+      ],
+      "boundsMin": [
+        4.753878593444824,
+        10.25443172454834,
+        -0.006821632385253906
+      ],
+      "boundsMax": [
+        4.879525184631348,
+        10.739922523498535,
+        0.462094783782959
+      ],
+      "vertices": 24,
+      "triangles": 16
+    },
+    {
+      "name": "Green elephant - scorpion_hull",
+      "kind": 0,
+      "materialIndex": 6,
+      "trackUnit": -1,
+      "pivot": [
+        4.76837158203125e-07,
+        5.999139785766602,
+        0.0
+      ],
+      "boundsMin": [
+        -8.27708625793457,
+        0.7986800074577332,
+        -15.672155380249023
+      ],
+      "boundsMax": [
+        8.277087211608887,
+        11.199599266052246,
+        15.672155380249023
+      ],
+      "vertices": 7638,
+      "triangles": 7718
+    },
+    {
+      "name": "Green elephant - beh_glass",
+      "kind": 0,
+      "materialIndex": 7,
+      "trackUnit": -1,
+      "pivot": [
+        -2.512489080429077,
+        9.761846542358398,
+        14.374333381652832
+      ],
+      "boundsMin": [
+        -4.226130485534668,
+        9.341748237609863,
+        13.954160690307617
+      ],
+      "boundsMax": [
+        -0.7988476753234863,
+        10.181944847106934,
+        14.794506072998047
+      ],
+      "vertices": 9,
+      "triangles": 3
+    },
+    {
+      "name": "Green elephant - beh_console",
+      "kind": 0,
+      "materialIndex": 8,
+      "trackUnit": -1,
+      "pivot": [
+        -0.15256977081298828,
+        7.417105674743652,
+        7.517422676086426
+      ],
+      "boundsMin": [
+        -4.8361616134643555,
+        3.1112639904022217,
+        -0.34125351905822754
+      ],
+      "boundsMax": [
+        4.531022071838379,
+        11.722947120666504,
+        15.3760986328125
+      ],
+      "vertices": 589,
+      "triangles": 364
+    },
+    {
+      "name": "Green elephant - quartz_light",
+      "kind": 0,
+      "materialIndex": 9,
+      "trackUnit": -1,
+      "pivot": [
+        -0.0006308555603027344,
+        5.661534786224365,
+        -0.7430133819580078
+      ],
+      "boundsMin": [
+        -4.576993942260742,
+        5.503432750701904,
+        -15.083866119384766
+      ],
+      "boundsMax": [
+        4.575732231140137,
+        5.819636821746826,
+        13.59783935546875
+      ],
+      "vertices": 402,
+      "triangles": 264
+    },
+    {
+      "name": "Authored rear ramp - beh_floor_metal",
+      "kind": 3,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        2.416754722595215,
+        0.8823570013046265,
+        -11.305187225341797
+      ],
+      "boundsMin": [
+        0.3714485168457031,
+        -0.29791802167892456,
+        -12.711580276489258
+      ],
+      "boundsMax": [
+        4.462060928344727,
+        2.0626320838928223,
+        -9.898794174194336
+      ],
+      "vertices": 4,
+      "triangles": 2
+    },
+    {
+      "name": "Green elephant - beh_floor_metal",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        -0.1859138011932373,
+        4.7413201332092285,
+        0.09302616119384766
+      ],
+      "boundsMin": [
+        -5.019803524017334,
+        2.045207977294922,
+        -13.405569076538086
+      ],
+      "boundsMax": [
+        4.647975921630859,
+        7.437432289123535,
+        13.591621398925781
+      ],
+      "vertices": 32,
+      "triangles": 26
+    },
+    {
+      "name": "Green elephant - beh_grate",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        0.7434041500091553,
+        6.321904182434082,
+        -6.011784553527832
+      ],
+      "boundsMin": [
+        -3.5332484245300293,
+        6.321903705596924,
+        -14.750982284545898
+      ],
+      "boundsMax": [
+        5.02005672454834,
+        6.321905136108398,
+        2.7274134159088135
+      ],
+      "vertices": 21,
+      "triangles": 9
+    },
+    {
+      "name": "Green elephant - beh_lower_control",
+      "kind": 0,
+      "materialIndex": 11,
+      "trackUnit": -1,
+      "pivot": [
+        -1.673856258392334,
+        4.276481628417969,
+        3.38218355178833
+      ],
+      "boundsMin": [
+        -3.1614208221435547,
+        3.3468017578125,
+        3.38218355178833
+      ],
+      "boundsMax": [
+        -0.18629169464111328,
+        5.206161975860596,
+        3.38218355178833
+      ],
+      "vertices": 4,
+      "triangles": 2
+    },
+    {
+      "name": "Authored rear ramp - beh_metal",
+      "kind": 3,
+      "materialIndex": 12,
+      "trackUnit": -1,
+      "pivot": [
+        2.4167556762695312,
+        0.6767175197601318,
+        -11.345841407775879
+      ],
+      "boundsMin": [
+        -0.00037860870361328125,
+        -0.7091969847679138,
+        -13.03203010559082
+      ],
+      "boundsMax": [
+        4.833889961242676,
+        2.0626320838928223,
+        -9.659652709960938
+      ],
+      "vertices": 26,
+      "triangles": 14
+    },
+    {
+      "name": "Green elephant - beh_metal",
+      "kind": 0,
+      "materialIndex": 12,
+      "trackUnit": -1,
+      "pivot": [
+        0.17991995811462402,
+        6.569702625274658,
+        0.07963371276855469
+      ],
+      "boundsMin": [
+        -7.995690822601318,
+        1.115527868270874,
+        -14.750982284545898
+      ],
+      "boundsMax": [
+        8.355530738830566,
+        12.023877143859863,
+        14.910249710083008
+      ],
+      "vertices": 669,
+      "triangles": 336
+    },
+    {
+      "name": "Green elephant - beh_panels",
+      "kind": 0,
+      "materialIndex": 13,
+      "trackUnit": -1,
+      "pivot": [
+        0.21618247032165527,
+        6.507753372192383,
+        0.006934165954589844
+      ],
+      "boundsMin": [
+        -7.995690822601318,
+        1.115527868270874,
+        -15.590370178222656
+      ],
+      "boundsMax": [
+        8.428055763244629,
+        11.899978637695312,
+        15.604238510131836
+      ],
+      "vertices": 1632,
+      "triangles": 907
+    },
+    {
+      "name": "Green elephant - beh_panels2",
+      "kind": 0,
+      "materialIndex": 14,
+      "trackUnit": -1,
+      "pivot": [
+        0.430314302444458,
+        6.972592353820801,
+        -0.06193733215332031
+      ],
+      "boundsMin": [
+        -7.623861789703369,
+        1.1155290603637695,
+        -15.494712829589844
+      ],
+      "boundsMax": [
+        8.484490394592285,
+        12.829655647277832,
+        15.370838165283203
+      ],
+      "vertices": 1252,
+      "triangles": 688
+    },
+    {
+      "name": "Green elephant - beh_parts",
+      "kind": 0,
+      "materialIndex": 15,
+      "trackUnit": -1,
+      "pivot": [
+        0.40825343132019043,
+        6.75888729095459,
+        -0.1547250747680664
+      ],
+      "boundsMin": [
+        -7.995690822601318,
+        0.13013797998428345,
+        -15.494712829589844
+      ],
+      "boundsMax": [
+        8.8121976852417,
+        13.387636184692383,
+        15.185262680053711
+      ],
+      "vertices": 1360,
+      "triangles": 784
+    },
+    {
+      "name": "Enclosure - oli_b_metal",
+      "kind": 0,
+      "materialIndex": 16,
+      "trackUnit": -1,
+      "pivot": [
+        -0.6707496643066406,
+        8.9224271774292,
+        -4.468031406402588
+      ],
+      "boundsMin": [
+        -6.028826713562012,
+        6.7658891677856445,
+        -14.635869979858398
+      ],
+      "boundsMax": [
+        4.6873273849487305,
+        11.078965187072754,
+        5.699807167053223
+      ],
+      "vertices": 246,
+      "triangles": 131
+    },
+    {
+      "name": "Enclosure - oli_b_trim",
+      "kind": 0,
+      "materialIndex": 17,
+      "trackUnit": -1,
+      "pivot": [
+        -2.384185791015625e-07,
+        8.797842025756836,
+        -4.7129597663879395
+      ],
+      "boundsMin": [
+        -5.802840709686279,
+        6.39896297454834,
+        -15.125726699829102
+      ],
+      "boundsMax": [
+        5.802840232849121,
+        11.196720123291016,
+        5.699807167053223
+      ],
+      "vertices": 354,
+      "triangles": 154
+    },
+    {
+      "name": "Enclosure - oli_panels2",
+      "kind": 0,
+      "materialIndex": 18,
+      "trackUnit": -1,
+      "pivot": [
+        -2.384185791015625e-07,
+        9.16958999633789,
+        -4.898776531219482
+      ],
+      "boundsMin": [
+        -5.802840709686279,
+        6.398763179779053,
+        -15.497360229492188
+      ],
+      "boundsMax": [
+        5.802840232849121,
+        11.940417289733887,
+        5.699807167053223
+      ],
+      "vertices": 781,
+      "triangles": 396
+    },
+    {
+      "name": "Enclosure - oli_parts",
+      "kind": 0,
+      "materialIndex": 19,
+      "trackUnit": -1,
+      "pivot": [
+        7.152557373046875e-07,
+        8.983414649963379,
+        -8.302863121032715
+      ],
+      "boundsMin": [
+        -6.196009159088135,
+        6.398763179779053,
+        -15.125726699829102
+      ],
+      "boundsMax": [
+        6.196010589599609,
+        11.568065643310547,
+        -1.4800000190734863
+      ],
+      "vertices": 650,
+      "triangles": 328
+    },
+    {
+      "name": "Enclosure - oli_tiling_panels",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -2.384185791015625e-07,
+        7.8865580558776855,
+        -8.431718826293945
+      ],
+      "boundsMin": [
+        -5.802840709686279,
+        6.39896297454834,
+        -14.753608703613281
+      ],
+      "boundsMax": [
+        5.802840232849121,
+        9.374153137207031,
+        -2.1098289489746094
+      ],
+      "vertices": 18,
+      "triangles": 8
+    },
+    {
+      "name": "Enclosure - oli_trim",
+      "kind": 0,
+      "materialIndex": 21,
+      "trackUnit": -1,
+      "pivot": [
+        0.00014448165893554688,
+        8.891684532165527,
+        -4.635193347930908
+      ],
+      "boundsMin": [
+        -4.687037467956543,
+        8.409215927124023,
+        -14.970193862915039
+      ],
+      "boundsMax": [
+        4.687326431274414,
+        9.374153137207031,
+        5.699807167053223
+      ],
+      "vertices": 52,
+      "triangles": 23
+    },
+    {
+      "name": "Rear door - oli_b_metal",
+      "kind": 2,
+      "materialIndex": 16,
+      "trackUnit": -1,
+      "pivot": [
+        -0.004010077263937833,
+        2.507240273284912,
+        -14.506983757019043
+      ],
+      "boundsMin": [
+        -1.6261165535355824,
+        2.4605197685241698,
+        -14.661064147949219
+      ],
+      "boundsMax": [
+        1.6180963990077066,
+        2.553960778045654,
+        -14.352903366088867
+      ],
+      "vertices": 162,
+      "triangles": 64
+    },
+    {
+      "name": "Rear door - oli_panels2",
+      "kind": 2,
+      "materialIndex": 18,
+      "trackUnit": -1,
+      "pivot": [
+        3.6857327793546266e-07,
+        4.801323868560791,
+        -14.454654693603516
+      ],
+      "boundsMin": [
+        -2.349999631426722,
+        2.057425,
+        -14.454654693603516
+      ],
+      "boundsMax": [
+        2.3500003685732778,
+        7.5452232139587405,
+        -14.454654693603516
+      ],
+      "vertices": 6,
+      "triangles": 4
+    },
+    {
+      "name": "Track belt 00 - left front",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 0,
+      "pivot": [
+        -6.053444862365723,
+        1.48744535446167,
+        3.013904333114624
+      ],
+      "boundsMin": [
+        -7.262138366699219,
+        1.9669532775878906e-06,
+        0.5038723945617676
+      ],
+      "boundsMax": [
+        -4.844751358032227,
+        2.974888801574707,
+        5.5239362716674805
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 01 - left front",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 0,
+      "pivot": [
+        -6.053444862365723,
+        1.48744535446167,
+        8.398180961608887
+      ],
+      "boundsMin": [
+        -7.262138366699219,
+        1.9669532775878906e-06,
+        5.88791036605835
+      ],
+      "boundsMax": [
+        -4.844751358032227,
+        2.974888801574707,
+        10.908451080322266
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 02 - left rear",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 1,
+      "pivot": [
+        -6.413022041320801,
+        1.48744535446167,
+        -11.117938995361328
+      ],
+      "boundsMin": [
+        -7.621589660644531,
+        1.9669532775878906e-06,
+        -13.627971649169922
+      ],
+      "boundsMax": [
+        -5.20445442199707,
+        2.974888801574707,
+        -8.607906341552734
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 03 - left rear",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 1,
+      "pivot": [
+        -6.413022041320801,
+        1.48744535446167,
+        -5.7233781814575195
+      ],
+      "boundsMin": [
+        -7.621589660644531,
+        1.9669532775878906e-06,
+        -8.233409881591797
+      ],
+      "boundsMax": [
+        -5.20445442199707,
+        2.974888801574707,
+        -3.213346481323242
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 04 - right front",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 2,
+      "pivot": [
+        6.042582988739014,
+        1.487443447113037,
+        3.013904333114624
+      ],
+      "boundsMin": [
+        4.833889961242676,
+        0.0,
+        0.5038723945617676
+      ],
+      "boundsMax": [
+        7.251276016235352,
+        2.974886894226074,
+        5.5239362716674805
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 05 - right front",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 2,
+      "pivot": [
+        6.042582988739014,
+        1.487443447113037,
+        8.398180961608887
+      ],
+      "boundsMin": [
+        4.833889961242676,
+        0.0,
+        5.88791036605835
+      ],
+      "boundsMax": [
+        7.251276016235352,
+        2.974886894226074,
+        10.908451080322266
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 06 - right rear",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 3,
+      "pivot": [
+        6.41074800491333,
+        1.487443447113037,
+        -11.117938995361328
+      ],
+      "boundsMin": [
+        5.202180862426758,
+        0.0,
+        -13.627971649169922
+      ],
+      "boundsMax": [
+        7.619315147399902,
+        2.974886894226074,
+        -8.607906341552734
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Track belt 07 - right rear",
+      "kind": 1,
+      "materialIndex": 3,
+      "trackUnit": 3,
+      "pivot": [
+        6.41074800491333,
+        1.487443447113037,
+        -5.7233781814575195
+      ],
+      "boundsMin": [
+        5.202180862426758,
+        0.0,
+        -8.233409881591797
+      ],
+      "boundsMax": [
+        7.619315147399902,
+        2.974886894226074,
+        -3.213346481323242
+      ],
+      "vertices": 36,
+      "triangles": 48
+    },
+    {
+      "name": "Dock threshold floor bridge",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        0.0,
+        1.9874249696731567,
+        -12.098491668701172
+      ],
+      "boundsMin": [
+        -5.054999828338623,
+        1.9174249172210693,
+        -14.70698356628418
+      ],
+      "boundsMax": [
+        5.054999828338623,
+        2.057425022125244,
+        -9.489999771118164
+      ],
+      "vertices": 36,
+      "triangles": 20
+    },
+    {
+      "name": "Upper stair landing bridge",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        -4.467499732971191,
+        6.233904838562012,
+        -2.690000057220459
+      ],
+      "boundsMin": [
+        -5.809999942779541,
+        6.133904933929443,
+        -4.179999828338623
+      ],
+      "boundsMax": [
+        -3.125,
+        6.333905220031738,
+        -1.2000000476837158
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Catwalk inboard edge",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        3.0275001525878906,
+        6.120999813079834,
+        -8.073492050170898
+      ],
+      "boundsMin": [
+        2.490000009536743,
+        5.929999828338623,
+        -14.466983795166016
+      ],
+      "boundsMax": [
+        3.565000057220459,
+        6.311999797821045,
+        -1.6799999475479126
+      ],
+      "vertices": 48,
+      "triangles": 28
+    },
+    {
+      "name": "Catwalk outboard edge",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        5.400000095367432,
+        6.120999813079834,
+        -7.893491744995117
+      ],
+      "boundsMin": [
+        4.985000133514404,
+        5.929999828338623,
+        -14.466983795166016
+      ],
+      "boundsMax": [
+        5.815000057220459,
+        6.311999797821045,
+        -1.3200000524520874
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Catwalk sill - port",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -5.769999980926514,
+        6.364999771118164,
+        -8.268491744995117
+      ],
+      "boundsMin": [
+        -5.840000152587891,
+        6.230000019073486,
+        -14.476984024047852
+      ],
+      "boundsMax": [
+        -5.699999809265137,
+        6.5,
+        -2.059999942779541
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Crosswalk base - port",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -4.650000095367432,
+        6.529999732971191,
+        0.7899999618530273
+      ],
+      "boundsMin": [
+        -4.675000190734863,
+        6.239999771118164,
+        -1.5199999809265137
+      ],
+      "boundsMax": [
+        -4.625,
+        6.820000171661377,
+        3.0999999046325684
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Crosswalk return - port",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -5.210000038146973,
+        6.582499980926514,
+        -1.7925000190734863
+      ],
+      "boundsMin": [
+        -5.800000190734863,
+        6.275000095367432,
+        -2.1500000953674316
+      ],
+      "boundsMax": [
+        -4.619999885559082,
+        6.889999866485596,
+        -1.434999942779541
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear screen cheek - port",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -4.609999656677246,
+        5.532712459564209,
+        -14.556983947753906
+      ],
+      "boundsMin": [
+        -6.179999828338623,
+        1.445425033569336,
+        -14.726984024047852
+      ],
+      "boundsMax": [
+        -3.0399999618530273,
+        9.619999885559082,
+        -14.386983871459961
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Dock edge apron - port",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        -3.25,
+        1.6623599529266357,
+        -17.566984176635742
+      ],
+      "boundsMin": [
+        -3.6500000953674316,
+        1.3259999752044678,
+        -20.50698471069336
+      ],
+      "boundsMax": [
+        -2.8499999046325684,
+        1.9987199306488037,
+        -14.626983642578125
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear jamb trim - port",
+      "kind": 0,
+      "materialIndex": 17,
+      "trackUnit": -1,
+      "pivot": [
+        -3.0999999046325684,
+        4.757712364196777,
+        -14.541984558105469
+      ],
+      "boundsMin": [
+        -3.180000066757202,
+        1.945425033569336,
+        -14.816984176635742
+      ],
+      "boundsMax": [
+        -3.0199999809265137,
+        7.569999694824219,
+        -14.266983985900879
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Catwalk sill - starboard",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        5.769999980926514,
+        6.364999771118164,
+        -8.268491744995117
+      ],
+      "boundsMin": [
+        5.699999809265137,
+        6.230000019073486,
+        -14.476984024047852
+      ],
+      "boundsMax": [
+        5.840000152587891,
+        6.5,
+        -2.059999942779541
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Crosswalk base - starboard",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        4.427499771118164,
+        6.529999732971191,
+        0.4799998998641968
+      ],
+      "boundsMin": [
+        4.179999828338623,
+        6.239999771118164,
+        -2.140000104904175
+      ],
+      "boundsMax": [
+        4.675000190734863,
+        6.820000171661377,
+        3.0999999046325684
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Crosswalk return - starboard",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        4.980000019073486,
+        6.582499980926514,
+        -2.1075000762939453
+      ],
+      "boundsMin": [
+        4.159999847412109,
+        6.275000095367432,
+        -2.1500000953674316
+      ],
+      "boundsMax": [
+        5.800000190734863,
+        6.889999866485596,
+        -2.065000057220459
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear screen cheek - starboard",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        4.609999656677246,
+        5.532712459564209,
+        -14.556983947753906
+      ],
+      "boundsMin": [
+        3.0399999618530273,
+        1.445425033569336,
+        -14.726984024047852
+      ],
+      "boundsMax": [
+        6.179999828338623,
+        9.619999885559082,
+        -14.386983871459961
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Dock edge apron - starboard",
+      "kind": 0,
+      "materialIndex": 10,
+      "trackUnit": -1,
+      "pivot": [
+        3.25,
+        1.6623599529266357,
+        -17.566984176635742
+      ],
+      "boundsMin": [
+        2.8499999046325684,
+        1.3259999752044678,
+        -20.50698471069336
+      ],
+      "boundsMax": [
+        3.6500000953674316,
+        1.9987199306488037,
+        -14.626983642578125
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear jamb trim - starboard",
+      "kind": 0,
+      "materialIndex": 17,
+      "trackUnit": -1,
+      "pivot": [
+        3.0999999046325684,
+        4.757712364196777,
+        -14.541984558105469
+      ],
+      "boundsMin": [
+        3.0199999809265137,
+        1.945425033569336,
+        -14.816984176635742
+      ],
+      "boundsMax": [
+        3.180000066757202,
+        7.569999694824219,
+        -14.266983985900879
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear ramp control jamb - port",
+      "kind": 0,
+      "materialIndex": 17,
+      "trackUnit": -1,
+      "pivot": [
+        -2.755000114440918,
+        4.74532413482666,
+        -14.536983489990234
+      ],
+      "boundsMin": [
+        -3.1500000953674316,
+        1.945425033569336,
+        -14.746983528137207
+      ],
+      "boundsMax": [
+        -2.359999895095825,
+        7.545223236083984,
+        -14.326983451843262
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear jamb stop - port",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -2.3499999046325684,
+        4.775323867797852,
+        -14.369483947753906
+      ],
+      "boundsMin": [
+        -2.390000104904175,
+        2.005424976348877,
+        -14.396984100341797
+      ],
+      "boundsMax": [
+        -2.309999942779541,
+        7.545223236083984,
+        -14.341983795166016
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear ramp control jamb - starboard",
+      "kind": 0,
+      "materialIndex": 17,
+      "trackUnit": -1,
+      "pivot": [
+        2.755000114440918,
+        4.74532413482666,
+        -14.536983489990234
+      ],
+      "boundsMin": [
+        2.359999895095825,
+        1.945425033569336,
+        -14.746983528137207
+      ],
+      "boundsMax": [
+        3.1500000953674316,
+        7.545223236083984,
+        -14.326983451843262
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear jamb stop - starboard",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        2.3499999046325684,
+        4.775323867797852,
+        -14.369483947753906
+      ],
+      "boundsMin": [
+        2.309999942779541,
+        2.005424976348877,
+        -14.396984100341797
+      ],
+      "boundsMax": [
+        2.390000104904175,
+        7.545223236083984,
+        -14.341983795166016
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Rear transom armor",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        0.0,
+        8.572610855102539,
+        -14.561983108520508
+      ],
+      "boundsMin": [
+        -3.0399999618530273,
+        7.5252227783203125,
+        -14.736983299255371
+      ],
+      "boundsMax": [
+        3.0399999618530273,
+        9.619999885559082,
+        -14.386983871459961
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Dock lintel visor",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        0.0,
+        6.607611656188965,
+        -14.186983108520508
+      ],
+      "boundsMin": [
+        -3.1500000953674316,
+        5.650000095367432,
+        -14.286983489990234
+      ],
+      "boundsMax": [
+        3.1500000953674316,
+        7.56522274017334,
+        -14.086983680725098
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Front diagonal wall - oli_trim",
+      "kind": 0,
+      "materialIndex": 21,
+      "trackUnit": -1,
+      "pivot": [
+        0.0,
+        3.65155029296875,
+        11.143487930297852
+      ],
+      "boundsMin": [
+        -3.5715224742889404,
+        1.1926910877227783,
+        8.674813270568848
+      ],
+      "boundsMax": [
+        3.5715224742889404,
+        6.110409259796143,
+        13.612162590026855
+      ],
+      "vertices": 1512,
+      "triangles": 504
+    },
+    {
+      "name": "Front diagonal wall - oli_panels2",
+      "kind": 0,
+      "materialIndex": 18,
+      "trackUnit": -1,
+      "pivot": [
+        0.0,
+        4.167876720428467,
+        11.25153923034668
+      ],
+      "boundsMin": [
+        -3.5715224742889404,
+        2.3085360527038574,
+        9.176301956176758
+      ],
+      "boundsMax": [
+        3.5715224742889404,
+        6.027217388153076,
+        13.326775550842285
+      ],
+      "vertices": 42,
+      "triangles": 14
+    },
+    {
+      "name": "Front diagonal wall - oli_b_metal",
+      "kind": 0,
+      "materialIndex": 16,
+      "trackUnit": -1,
+      "pivot": [
+        -0.024933338165283203,
+        2.6124653816223145,
+        9.766214370727539
+      ],
+      "boundsMin": [
+        -2.4609079360961914,
+        2.4715023040771484,
+        9.624006271362305
+      ],
+      "boundsMax": [
+        2.411041259765625,
+        2.7534286975860596,
+        9.90842342376709
+      ],
+      "vertices": 192,
+      "triangles": 64
+    },
+    {
+      "name": "Front diagonal wall - starboard return",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        3.7249999046325684,
+        3.994999885559082,
+        10.920000076293945
+      ],
+      "boundsMin": [
+        3.5,
+        1.8899998664855957,
+        8.989999771118164
+      ],
+      "boundsMax": [
+        3.950000047683716,
+        6.099999904632568,
+        12.850000381469727
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Front lower sill",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        0.19000005722045898,
+        2.265000104904175,
+        9.184999465942383
+      ],
+      "boundsMin": [
+        -3.569999933242798,
+        2.140000104904175,
+        9.0
+      ],
+      "boundsMax": [
+        3.950000047683716,
+        2.390000104904175,
+        9.369999885559082
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Cabin approach - roof slope",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -2.134999990463257,
+        9.845000267028809,
+        6.234999656677246
+      ],
+      "boundsMin": [
+        -3.759999990463257,
+        9.180000305175781,
+        5.639999866485596
+      ],
+      "boundsMax": [
+        -0.5099999904632568,
+        10.510000228881836,
+        6.829999923706055
+      ],
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Cabin approach - roof cap",
+      "kind": 0,
+      "materialIndex": 20,
+      "trackUnit": -1,
+      "pivot": [
+        -2.505000114440918,
+        10.404999732971191,
+        8.114999771118164
+      ],
+      "boundsMin": [
+        -4.5,
+        10.359999656677246,
+        6.760000228881836
+      ],
+      "boundsMax": [
+        -0.5099999904632568,
+        10.449999809265137,
+        9.470000267028809
+      ],
+      "vertices": 36,
+      "triangles": 20
+    }
+  ],
+  "totalVertices": 20218,
+  "totalTriangles": 14867,
+  "kindMeaning": {
+    "0": "static hull/interior/floor",
+    "1": "tread belt UV animation only",
+    "2": "rear door, hide for dock opening",
+    "3": "authored rear ramp, hide when vanilla dock ramp is used"
+  },
+  "trackAnimation": "Apply each signed uvPerSourceMetre * forwardTravelMetres / rootUniformScale to that belt material U offset. Use Repeat wrap. Keep wheels and fittings static. At forward speed top treads move forward, bottom treads backward.",
+  "attribution": {
+    "author": "jameslucino117",
+    "license": "CC-BY-4.0",
+    "source": "https://sketchfab.com/3d-models/vehicleshumangroundelephant-7d0cc9dcb95c4f318221b7f5cc6e9d3d"
+  }
+}
