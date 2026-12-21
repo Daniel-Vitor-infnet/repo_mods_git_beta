@@ -26,6 +26,12 @@
                       "sha256":  "9d3acb5433c34e0621ba3371a3f574c606bed29f701cd7be90fd1e74567da67d"
                   },
                   {
+                      "path":  "BepInEx/plugins/FeralElf-The_TARDIS/tardis",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__FeralElf-The_TARDIS__tardis",
+                      "size":  332818645,
+                      "sha256":  "55a3bd89a72d5b017fce45e55b4c5bdc9ed8a174247942115b9134a6ec6fc73f"
+                  },
+                  {
                       "path":  "BepInEx/plugins/Woopsy-After_Hours_Elementary/AfterHoursElementary.repobundle",
                       "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Woopsy-After_Hours_Elementary__AfterHoursElementary.repobundle",
                       "size":  538596865,
