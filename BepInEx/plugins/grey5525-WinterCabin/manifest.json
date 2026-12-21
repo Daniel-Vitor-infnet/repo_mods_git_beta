@@ -1,0 +1,9 @@
+{
+  "name": "WinterCabin",
+  "description": "A Cozy Cabin for the Holidays!",
+  "version_number": "0.0.1",
+  "dependencies": [
+    "Zehs-REPOLib-3.0.1"
+  ],
+  "website_url": "https://ko-fi.com/grey5525"
+}
