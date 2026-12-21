@@ -1,7 +1,7 @@
 {
   "name": "NajWeapons",
-  "description": "Rocket Launcher, Black Hole Grenade, Grenade Pouch / Ракетница, граната чёрной дыры, подсумок. Spear, Megaphone, C4 Remote, Net Launcher, Flamethrower, Harpoon and Cryo Cannon. Co-op in testing.",
-  "version_number": "0.17.3",
+  "description": "Hornet SMG, Rocket Launcher, Black Hole Grenade, Grenade Pouch, Spear, Megaphone, C4, Net Launcher, Flamethrower, Harpoon, Cryo Cannon. Co-op in testing.",
+  "version_number": "0.18.4",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.1"

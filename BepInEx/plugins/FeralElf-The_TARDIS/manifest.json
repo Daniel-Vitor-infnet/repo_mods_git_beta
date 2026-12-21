@@ -1,0 +1,9 @@
+{
+  "name": "The_TARDIS",
+  "version_number": "1.0.1",
+  "website_url": "",
+  "description": "Replaces the truck with a bigger on the inside TARDIS. Also changes the menus and loading screen. Requires all players to have it downloaded.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
