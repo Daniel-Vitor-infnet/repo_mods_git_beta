@@ -1,0 +1,9 @@
+{
+  "name": "UnlockAllCosmetics",
+  "version_number": "1.0.5",
+  "website_url": "",
+  "description": "Unlocks every cosmetic in the REPO meta save (557 assets on the current build) and saves it immediately. Auto-unlock on game load + F7 hotkey for a live session. Updated for the 29.10.2026 game update (Unity 6).",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
