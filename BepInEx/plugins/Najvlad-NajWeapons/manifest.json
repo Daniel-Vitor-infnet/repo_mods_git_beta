@@ -1,7 +1,7 @@
 {
   "name": "NajWeapons",
-  "description": "Hornet SMG, Rocket Launcher, Black Hole Grenade, Grenade Pouch, Spear, Megaphone, C4, Net Launcher, Flamethrower, Harpoon, Cryo Cannon. Co-op in testing.",
-  "version_number": "0.18.4",
+  "description": "Desert Eagle, Hornet SMG, Rocket Launcher, Black Hole Grenade, Grenade Pouch, Spear, Megaphone, C4, Net Launcher, Flamethrower, Harpoon, Cryo Cannon. Co-op in testing.",
+  "version_number": "0.19.2",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "Zehs-REPOLib-4.5.1"

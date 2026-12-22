@@ -1,11 +1,10 @@
 {
   "name": "The_Scratching_Post",
-  "description": "An abandoned hotel made for cats and equiped with ammenities",
-  "version_number": "1.1.1",
+  "description": "An abandoned hotel made for cats and equipped with ammenities",
+  "version_number": "1.2.0",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
-    "Zehs-REPOLib-4.5.2",
-    "Eberk-Cats-2.14.1"
+    "Zehs-REPOLib-4.5.2"
   ],
   "website_url": "https://ko-fi.com/eberk30"
 }
